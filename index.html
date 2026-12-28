@@ -19,7 +19,7 @@ input{flex:1 1 220px;min-width:0}
 ul{list-style:none;margin:14px 0;padding:0}
 li.g{display:grid;grid-template-columns:150px minmax(0,1fr) 170px 44px;gap:4px 16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;margin-bottom:10px}
 li.g img{width:150px;aspect-ratio:16/9;object-fit:cover;border-radius:6px;background:var(--line);display:block}
-h2{font-size:1rem;margin:0;overflow-wrap:anywhere}h2 a{color:inherit;text-decoration:none}h2 a:hover{text-decoration:underline}
+h2{font-size:1rem;margin:0;overflow-wrap:anywhere}.mute a{color:inherit}
 .v{font-size:.9rem}.v b.buy{color:var(--buy)}.v b.ok{color:var(--ok)}.v b.wait{color:var(--wait)}
 .p{text-align:right;font-variant-numeric:tabular-nums}.p strong{font-size:1.25rem}
 .star{font-size:1.4rem;width:44px;height:44px;border:0;background:none;color:var(--accent);cursor:pointer}
@@ -32,6 +32,7 @@ details{font-size:.875rem}summary{cursor:pointer;color:var(--mute);padding:4px 0
 <body><main>
 <h1>eShop 特價追蹤</h1>
 <p class="mute" id="meta">讀取中…</p>
+<p class="mute">價格都是台灣區台幣價。台灣 eShop 沒有網頁版遊戲頁面，購買請在 Switch 主機的 eShop 搜尋遊戲名稱。</p>
 <div class="bar">
 <input id="q" type="search" placeholder="搜尋遊戲名稱" aria-label="搜尋遊戲名稱">
 <select id="show" aria-label="顯示範圍"><option value="sale">特價中</option><option value="buy">值得買</option><option value="new">最近 3 天開始特價</option><option value="star">我的關注</option><option value="all">全部遊戲</option></select>
@@ -53,8 +54,8 @@ let stars=new Set();try{stars=new Set(JSON.parse(localStorage.stars||'[]'))}catc
 let games=[],limit=PAGE;
 function row(g){
   const li=el('li','g'),img=el('img');img.loading='lazy';img.alt='';if(g.img)img.src=g.img;
-  const mid=el('div'),h=el('h2'),a=el('a','',g.title||g.id);
-  a.href=`https://ec.nintendo.com/TW/zh/${kind(g.id)}/${g.id}`;a.target='_blank';a.rel='noopener';h.append(a);mid.append(h);
+  const mid=el('div'),h=el('h2','',g.title||g.id),a=el('a','','遊戲介紹（香港網頁，港幣標價）');
+  a.href=`https://ec.nintendo.com/HK/zh/${kind(g.id)}/${g.id}`;a.target='_blank';a.rel='noopener';mid.append(h);
   const v=el('p','v');
   if(g.cur){const [k,t]=g.verdict;v.append(el('b',k,LABEL[k]),'　'+t)}else v.textContent='目前沒有特價';
   mid.append(v);
@@ -62,6 +63,7 @@ function row(g){
   mid.append(el('p','mute',last?`上次特價 ${nt(last.price)}（-${last.pct}%），${day(last.start)} 起`:'上次特價：尚無紀錄'));
   if(g.past.length>1){const d=el('details'),o=el('ol');d.append(el('summary','',`過去 ${g.past.length} 次特價`));
     [...g.past].reverse().forEach(s=>o.append(el('li','',`${day(s.start)}–${day(s.end)}　${nt(s.price)}（-${s.pct}%）`)));d.append(o);mid.append(d)}
+  const intro=el('p','mute');intro.append(a);mid.append(intro);
   const p=el('div','p');
   if(g.cur){p.append(el('strong','',nt(g.cur.price)),` -${g.cur.pct}%`);const m=el('p','mute');m.append('原價 ',el('s','',nt(g.regular)));p.append(m);
     const left=Math.ceil((new Date(g.cur.end)-Date.now())/DAY);p.append(el('p','mute',`${day(g.cur.end)} 截止，剩 ${left} 天`))}
