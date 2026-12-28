@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>eShop 特價追蹤</title>
+<style>
+:root{color-scheme:light dark;--bg:#f4f5f3;--card:#fff;--ink:#1d2321;--mute:#626b67;--line:#dce0dc;--buy:#0b6b4f;--ok:#805300;--wait:#626b67;--accent:#0b6b4f}
+@media(prefers-color-scheme:dark){:root{--bg:#151918;--card:#1e2422;--ink:#e9eeeb;--mute:#9ba6a1;--line:#323a37;--buy:#6fd3b0;--ok:#ecb95c;--wait:#9ba6a1;--accent:#6fd3b0}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,"PingFang TC","Noto Sans TC",sans-serif}
+main{max-width:1000px;margin:auto;padding:28px 16px 60px}
+h1{font-size:1.6rem;margin:0}
+p{margin:0}.mute{color:var(--mute);font-size:.875rem}
+.bar{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 14px}
+input,select{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 10px;min-height:44px}
+input{flex:1 1 220px;min-width:0}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+ul{list-style:none;margin:14px 0;padding:0}
+li.g{display:grid;grid-template-columns:150px minmax(0,1fr) 170px 44px;gap:4px 16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;margin-bottom:10px}
+li.g img{width:150px;aspect-ratio:16/9;object-fit:cover;border-radius:6px;background:var(--line);display:block}
+h2{font-size:1rem;margin:0;overflow-wrap:anywhere}h2 a{color:inherit;text-decoration:none}h2 a:hover{text-decoration:underline}
+.v{font-size:.9rem}.v b.buy{color:var(--buy)}.v b.ok{color:var(--ok)}.v b.wait{color:var(--wait)}
+.p{text-align:right;font-variant-numeric:tabular-nums}.p strong{font-size:1.25rem}
+.star{font-size:1.4rem;width:44px;height:44px;border:0;background:none;color:var(--accent);cursor:pointer}
+details{font-size:.875rem}summary{cursor:pointer;color:var(--mute);padding:4px 0}details ol{margin:0;padding-left:20px}
+#more{display:block;margin:auto;font:inherit;color:inherit;padding:10px 20px;border:1px solid var(--line);border-radius:8px;background:var(--card);cursor:pointer}
+#more[hidden]{display:none}
+@media(max-width:640px){li.g{grid-template-columns:96px minmax(0,1fr) 44px}li.g img{width:96px}.p{grid-column:1/3;grid-row:2;text-align:left}.star{grid-column:3;grid-row:1}}
+</style>
+</head>
+<body><main>
+<h1>eShop 特價追蹤</h1>
+<p class="mute" id="meta">讀取中…</p>
+<div class="bar">
+<input id="q" type="search" placeholder="搜尋遊戲名稱" aria-label="搜尋遊戲名稱">
+<select id="show" aria-label="顯示範圍"><option value="sale">特價中</option><option value="buy">值得買</option><option value="new">最近 3 天開始特價</option><option value="star">我的關注</option><option value="all">全部遊戲</option></select>
+<select id="sort" aria-label="排序"><option value="pct">折扣最多</option><option value="price">價格最低</option><option value="end">最快結束</option><option value="rel">最新發售</option></select>
+</div>
+<p class="mute" id="count" role="status"></p>
+<ul id="list"></ul>
+<button id="more" hidden>顯示更多</button>
+<p class="mute" id="foot" style="margin-top:28px"></p>
+</main>
+<script>
+const $=i=>document.getElementById(i),DAY=864e5,PAGE=60;
+const nt=n=>'NT$'+n.toLocaleString('en-US');
+const day=s=>new Date(s).toLocaleDateString('zh-TW',{timeZone:'Asia/Taipei',year:'numeric',month:'numeric',day:'numeric'});
+const kind=id=>id.startsWith('7007')?'bundles':id.startsWith('7005')?'aocs':'titles';
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const LABEL={buy:'值得買',ok:'可以買',wait:'建議等'};
+let stars=new Set();try{stars=new Set(JSON.parse(localStorage.stars||'[]'))}catch{}
+let games=[],limit=PAGE;
+function row(g){
+  const li=el('li','g'),img=el('img');img.loading='lazy';img.alt='';if(g.img)img.src=g.img;
+  const mid=el('div'),h=el('h2'),a=el('a','',g.title||g.id);
+  a.href=`https://ec.nintendo.com/TW/zh/${kind(g.id)}/${g.id}`;a.target='_blank';a.rel='noopener';h.append(a);mid.append(h);
+  const v=el('p','v');
+  if(g.cur){const [k,t]=g.verdict;v.append(el('b',k,LABEL[k]),'　'+t)}else v.textContent='目前沒有特價';
+  mid.append(v);
+  const last=g.past.at(-1);
+  mid.append(el('p','mute',last?`上次特價 ${nt(last.price)}（-${last.pct}%），${day(last.start)} 起`:'上次特價：尚無紀錄'));
+  if(g.past.length>1){const d=el('details'),o=el('ol');d.append(el('summary','',`過去 ${g.past.length} 次特價`));
+    [...g.past].reverse().forEach(s=>o.append(el('li','',`${day(s.start)}–${day(s.end)}　${nt(s.price)}（-${s.pct}%）`)));d.append(o);mid.append(d)}
+  const p=el('div','p');
+  if(g.cur){p.append(el('strong','',nt(g.cur.price)),` -${g.cur.pct}%`);const m=el('p','mute');m.append('原價 ',el('s','',nt(g.regular)));p.append(m);
+    const left=Math.ceil((new Date(g.cur.end)-Date.now())/DAY);p.append(el('p','mute',`${day(g.cur.end)} 截止，剩 ${left} 天`))}
+  else p.append(el('strong','',g.regular?nt(g.regular):'免費'));
+  const b=el('button','star');const paint=()=>{const on=stars.has(g.id);b.textContent=on?'★':'☆';b.setAttribute('aria-pressed',on)};
+  b.setAttribute('aria-label','關注 '+g.title);paint();
+  b.onclick=()=>{stars.has(g.id)?stars.delete(g.id):stars.add(g.id);try{localStorage.stars=JSON.stringify([...stars])}catch{}paint()};
+  li.append(img,mid,p,b);return li}
+function draw(){
+  const q=$('q').value.trim().toLowerCase(),s=$('show').value,o=$('sort').value,far=Infinity;
+  const r=games.filter(g=>(g.title||'').toLowerCase().includes(q)&&(s=='all'||(s=='star'?stars.has(g.id):g.cur&&(s=='sale'||(s=='buy'?g.verdict[0]=='buy':Date.now()-new Date(g.cur.start)<3*DAY)))));
+  const key={pct:g=>-(g.cur?.pct??-1),price:g=>g.cur?.price??g.regular,end:g=>g.cur?+new Date(g.cur.end):far,rel:g=>-(Date.parse(g.released)||0)}[o];
+  r.sort((a,b)=>{const x=key(a),y=key(b);return x<y?-1:x>y?1:0});
+  $('count').textContent=r.length?`共 ${r.length} 款`:s=='star'?'還沒有關注的遊戲。按遊戲右邊的 ☆ 加入。':'沒有符合的遊戲。';
+  $('list').replaceChildren(...r.slice(0,limit).map(row));$('more').hidden=r.length<=limit}
+['q','show','sort'].forEach(i=>$(i).addEventListener('input',()=>{limit=PAGE;draw()}));
+$('more').onclick=()=>{limit+=PAGE;draw()};
+fetch('data/games.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{
+  games=Object.entries(d.games).map(([id,g])=>{const on=g.on_sale&&new Date(g.sales.at(-1).end)>Date.now();return{...g,id,cur:on?g.sales.at(-1):null,past:on?g.sales.slice(0,-1):g.sales}});
+  $('meta').textContent=`台灣區，${new Date(d.updated).toLocaleString('zh-TW',{timeZone:'Asia/Taipei',dateStyle:'medium',timeStyle:'short'})} 更新`;
+  $('foot').textContent=`價格紀錄從 ${day(d.since)} 開始累積。購買建議只比較價格，不代表遊戲評價。非任天堂官方網站，價格以 eShop 結帳頁為準。`;draw()
+}).catch(()=>{$('meta').textContent='價格資料讀取失敗，請重新整理。'});
+</script></body></html>
