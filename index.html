@@ -82,6 +82,6 @@ $('more').onclick=()=>{limit+=PAGE;draw()};
 fetch('data/games.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{
   games=Object.entries(d.games).map(([id,g])=>{const on=g.on_sale&&new Date(g.sales.at(-1).end)>Date.now();return{...g,id,cur:on?g.sales.at(-1):null,past:on?g.sales.slice(0,-1):g.sales}});
   $('meta').textContent=`台灣區，${new Date(d.updated).toLocaleString('zh-TW',{timeZone:'Asia/Taipei',dateStyle:'medium',timeStyle:'short'})} 更新`;
-  $('foot').textContent=`價格紀錄從 ${day(d.since)} 開始累積。購買建議只比較價格，不代表遊戲評價。非任天堂官方網站，價格以 eShop 結帳頁為準。`;draw()
+  $('foot').textContent=`價格紀錄從 ${day(d.since)} 開始累積。遊戲清單更新於 ${day(d.catalog_updated)}。購買建議只比較價格，不代表遊戲評價。非任天堂官方網站，價格以 eShop 結帳頁為準。`;draw()
 }).catch(()=>{$('meta').textContent='價格資料讀取失敗，請重新整理。'});
 </script></body></html>

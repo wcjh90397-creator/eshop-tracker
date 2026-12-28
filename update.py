@@ -1,4 +1,8 @@
-"""每天抓台灣 eShop 價格，更新 data/games.json（只用 Python 標準函式庫）。
+"""追蹤台灣 eShop 價格（只用 Python 標準函式庫）。
+
+python3 update.py            更新價格 data/games.json（GitHub 每天自動執行）
+python3 update.py --catalog  更新遊戲目錄 data/catalog.json（要在自己的電腦執行，
+                             商店網站對雲端伺服器會要求機器人驗證）
 
 名稱、圖片：任天堂香港商店的公開目錄（與台灣區共用遊戲編號）
 台幣價格、折扣期間：任天堂價格 API（country=TW）
@@ -13,6 +17,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 DATA = Path(__file__).parent / "data" / "games.json"
+CATALOG_FILE = DATA.with_name("catalog.json")
 CATALOG = "https://store.nintendo.com.hk/games/all-released-games?product_list_limit=48&p={}"
 PRICE = "https://api.ec.nintendo.com/v1/price?country=TW&lang=zh&ids={}"
 
@@ -52,7 +57,7 @@ def fetch_catalog():
     for p in range(2, (total + 47) // 48 + 1):
         time.sleep(0.7)
         games.update(parse_catalog(get(CATALOG.format(p))))
-    if len(games) < total * 0.9:
+    if not total or len(games) < total * 0.9:
         raise RuntimeError(f"目錄只讀到 {len(games)} / {total} 款，網頁格式可能改了")
     return games
 
@@ -108,11 +113,21 @@ def verdict(game):
     return "wait", f"曾經賣過 NT${low:,}"
 
 
+def save(path, data):
+    path.write_text(json.dumps(data, ensure_ascii=False, indent=0, sort_keys=True), "utf-8")
+
+
 def main():
     now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    if "--catalog" in sys.argv:
+        games = fetch_catalog()
+        save(CATALOG_FILE, {"updated": now, "games": games})
+        print(f"目錄 {len(games)} 款")
+        return
     old = json.loads(DATA.read_text("utf-8")) if DATA.exists() else {"since": now, "games": {}}
     games = old["games"]
-    catalog = fetch_catalog()
+    saved = json.loads(CATALOG_FILE.read_text("utf-8"))
+    catalog = saved["games"]
     prices = fetch_prices(sorted(set(catalog) | set(games)))
     live = {k: p for k, p in prices.items() if p["sales_status"] == "onsale" and "regular_price" in p}
     if len(live) < max(50, len(games) * 0.5):
@@ -127,7 +142,8 @@ def main():
     for g in games.values():
         g["verdict"] = verdict(g) if g["on_sale"] else None
     old["updated"] = now
-    DATA.write_text(json.dumps(old, ensure_ascii=False, indent=0, sort_keys=True), "utf-8")
+    old["catalog_updated"] = saved["updated"]
+    save(DATA, old)
     print(f"目錄 {len(catalog)}，台灣有售 {len(live)}，特價中 {sum(g['on_sale'] for g in games.values())}")
 
 
