@@ -8,7 +8,7 @@ echo "== $(date '+%F %T') 開始"
 for i in {1..10}; do git ls-remote origin >/dev/null 2>&1 && break; sleep 30; done
 git pull -q --rebase
 python3 update.py --catalog
-git add data/catalog.json
-git commit -q -m "更新遊戲目錄 $(date +%F)" -- data/catalog.json
+git add data/catalog.json data/details.json
+git commit -q -m "更新遊戲目錄 $(date +%F)" -- data/catalog.json data/details.json
 git push -q || { git pull -q --rebase && git push -q; }
 echo "== $(date '+%F %T') 完成"

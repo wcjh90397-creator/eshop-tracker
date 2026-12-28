@@ -1,0 +1,13080 @@
+{
+"70010000008801": {
+"genres": [
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 4
+},
+"70010000008802": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 6
+},
+"70010000008864": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000008902": {
+"genres": [
+"動作"
+],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70010000008922": {
+"genres": [
+"射擊"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000009065": {
+"genres": [
+"動作",
+"射擊"
+],
+"local": 4,
+"motion": false,
+"online": 0
+},
+"70010000009102": {
+"genres": [
+"格鬥"
+],
+"local": 2,
+"motion": true,
+"online": 2
+},
+"70010000009162": {
+"genres": [
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000009164": {
+"genres": [
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000009221": {
+"genres": [
+"動作",
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000009229": {
+"genres": [
+"動作",
+"派對",
+"運動"
+],
+"local": 4,
+"motion": false,
+"online": 1
+},
+"70010000009367": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000009372": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 1
+},
+"70010000009373": {
+"genres": [
+"派對",
+"競賽"
+],
+"local": 4,
+"motion": false,
+"online": 12
+},
+"70010000009374": {
+"genres": [
+"動作",
+"派對"
+],
+"local": 2,
+"motion": true,
+"online": 0
+},
+"70010000009376": {
+"genres": [
+"動作",
+"派對",
+"益智"
+],
+"local": 4,
+"motion": false,
+"online": 0
+},
+"70010000009377": {
+"genres": [
+"冒險",
+"模擬"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000009381": {
+"genres": [
+"格鬥"
+],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70010000009382": {
+"genres": [
+"動作"
+],
+"local": 4,
+"motion": false,
+"online": 0
+},
+"70010000009403": {
+"genres": [
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 8
+},
+"70010000009601": {
+"genres": [
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70010000009641": {
+"genres": [
+"動作",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 8
+},
+"70010000009642": {
+"genres": [
+"動作",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 8
+},
+"70010000009643": {
+"genres": [
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70010000009647": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000009718": {
+"genres": [
+"動作",
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000009741": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000009847": {
+"genres": [
+"動作",
+"音樂遊戲"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000010041": {
+"genres": [
+"動作",
+"格鬥",
+"運動"
+],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70010000010134": {
+"genres": [
+"動作"
+],
+"local": 0,
+"motion": false,
+"online": 0
+},
+"70010000010203": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000010278": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000010321": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000010528": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000010572": {
+"genres": [
+"射擊"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000010625": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000010663": {
+"genres": [
+"音樂遊戲"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000010680": {
+"genres": [
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 1
+},
+"70010000010681": {
+"genres": [
+"派對",
+"運動"
+],
+"local": 4,
+"motion": true,
+"online": 4
+},
+"70010000010683": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000010816": {
+"genres": [
+"冒險",
+"益智"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000010825": {
+"genres": [
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000011025": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70010000011064": {
+"genres": [
+"動作",
+"益智"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70010000011066": {
+"genres": [
+"動作",
+"益智"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70010000011067": {
+"genres": [
+"冒險",
+"動作",
+"益智"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000011229": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000011230": {
+"genres": [
+"動作",
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000011357": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70010000011472": {
+"genres": [
+"音樂遊戲"
+],
+"local": 1,
+"motion": false,
+"online": 3
+},
+"70010000011484": {
+"genres": [
+"運動"
+],
+"local": 4,
+"motion": false,
+"online": 0
+},
+"70010000011605": {
+"genres": [
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70010000011639": {
+"genres": [
+"競賽"
+],
+"local": 4,
+"motion": false,
+"online": 12
+},
+"70010000011652": {
+"genres": [
+"冒險",
+"模擬"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000011852": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000011856": {
+"genres": [
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000011897": {
+"genres": [
+"派對"
+],
+"local": 2,
+"motion": true,
+"online": 0
+},
+"70010000011999": {
+"genres": [
+"動作",
+"派對",
+"益智"
+],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70010000012033": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 1
+},
+"70010000012034": {
+"genres": [
+"動作",
+"益智"
+],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70010000012088": {
+"genres": [
+"動作",
+"模擬"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000012097": {
+"genres": [
+"動作"
+],
+"local": 8,
+"motion": false,
+"online": 8
+},
+"70010000012132": {
+"genres": [
+"動作"
+],
+"local": 4,
+"motion": false,
+"online": 1
+},
+"70010000012137": {
+"genres": [
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000012248": {
+"genres": [],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000012263": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000012345": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000012347": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000012361": {
+"genres": [
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70010000012522": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 1
+},
+"70010000012526": {
+"genres": [
+"動作",
+"派對"
+],
+"local": 8,
+"motion": false,
+"online": 8
+},
+"70010000012582": {
+"genres": [
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000012664": {
+"genres": [
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 6
+},
+"70010000012684": {
+"genres": [
+"動作",
+"派對"
+],
+"local": 4,
+"motion": true,
+"online": 0
+},
+"70010000012752": {
+"genres": [
+"冒險",
+"音樂遊戲"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000012849": {
+"genres": [
+"冒險",
+"動作",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000012853": {
+"genres": [
+"冒險",
+"動作",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000012857": {
+"genres": [
+"冒險",
+"動作",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000012889": {
+"genres": [
+"射擊"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000012908": {
+"genres": [
+"動作",
+"格鬥",
+"派對"
+],
+"local": 8,
+"motion": false,
+"online": 4
+},
+"70010000012912": {
+"genres": [
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000012963": {
+"genres": [
+"冒險",
+"格鬥"
+],
+"local": 6,
+"motion": false,
+"online": 8
+},
+"70010000012976": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000013053": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000013094": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000013161": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000013222": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000013358": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000013363": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70010000013535": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000013556": {
+"genres": [
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000013576": {
+"genres": [
+"桌上遊戲"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000013577": {
+"genres": [
+"冒險",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000013581": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 4,
+"motion": false,
+"online": 0
+},
+"70010000013586": {
+"genres": [
+"冒險",
+"動作",
+"角色扮演"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000013601": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000013611": {
+"genres": [
+"派對",
+"運動"
+],
+"local": 4,
+"motion": true,
+"online": 0
+},
+"70010000013625": {
+"genres": [
+"動作",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000013723": {
+"genres": [
+"音樂遊戲"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000013830": {
+"genres": [
+"動作",
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70010000013831": {
+"genres": [
+"競賽"
+],
+"local": 4,
+"motion": false,
+"online": 0
+},
+"70010000013864": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000013979": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 4,
+"motion": false,
+"online": 0
+},
+"70010000014321": {
+"genres": [
+"冒險",
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 8
+},
+"70010000014348": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000014357": {
+"genres": [
+"射擊"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000014422": {
+"genres": [
+"冒險",
+"音樂遊戲"
+],
+"local": 4,
+"motion": false,
+"online": 0
+},
+"70010000014443": {
+"genres": [
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000014450": {
+"genres": [
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 8
+},
+"70010000014494": {
+"genres": [
+"動作",
+"射擊"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000014554": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000014595": {
+"genres": [
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000014607": {
+"genres": [
+"動作",
+"桌上遊戲",
+"派對"
+],
+"local": 4,
+"motion": true,
+"online": 4
+},
+"70010000014621": {
+"genres": [
+"動作",
+"射擊",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 8
+},
+"70010000014707": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000014731": {
+"genres": [
+"動作",
+"派對",
+"競賽",
+"運動"
+],
+"local": 8,
+"motion": false,
+"online": 0
+},
+"70010000014793": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000014888": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000014890": {
+"genres": [
+"競賽",
+"運動"
+],
+"local": 4,
+"motion": false,
+"online": 8
+},
+"70010000014924": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000014944": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000015122": {
+"genres": [
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000015128": {
+"genres": [
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 8
+},
+"70010000015150": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000015163": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 8
+},
+"70010000015172": {
+"genres": [
+"格鬥"
+],
+"local": 4,
+"motion": true,
+"online": 0
+},
+"70010000015247": {
+"genres": [
+"動作",
+"運動"
+],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70010000015478": {
+"genres": [
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70010000015667": {
+"genres": [
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000015693": {
+"genres": [
+"交流",
+"角色扮演"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70010000015694": {
+"genres": [
+"交流",
+"角色扮演"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70010000015706": {
+"genres": [
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 10
+},
+"70010000015845": {
+"genres": [
+"冒險",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000015870": {
+"genres": [
+"競賽",
+"運動"
+],
+"local": 4,
+"motion": false,
+"online": 8
+},
+"70010000015875": {
+"genres": [
+"冒險",
+"動作",
+"射擊"
+],
+"local": 2,
+"motion": false,
+"online": 4
+},
+"70010000015879": {
+"genres": [
+"動作",
+"射擊"
+],
+"local": 2,
+"motion": false,
+"online": 6
+},
+"70010000015945": {
+"genres": [
+"動作",
+"模擬"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000015947": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000015950": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000015982": {
+"genres": [
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000016043": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000016050": {
+"genres": [
+"冒險",
+"動作",
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 8
+},
+"70010000016165": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000016195": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000016261": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000016505": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000016581": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000016610": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000016696": {
+"genres": [
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000016881": {
+"genres": [
+"冒險",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000016891": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70010000016903": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000017081": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000017149": {
+"genres": [
+"動作"
+],
+"local": 4,
+"motion": false,
+"online": 0
+},
+"70010000017203": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000017204": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000017442": {
+"genres": [
+"射擊"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000017458": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000017531": {
+"genres": [
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 8
+},
+"70010000017616": {
+"genres": [
+"動作",
+"射擊"
+],
+"local": 4,
+"motion": false,
+"online": 8
+},
+"70010000017903": {
+"genres": [
+"動作",
+"射擊",
+"角色扮演"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000018001": {
+"genres": [
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000018065": {
+"genres": [
+"動作",
+"射擊"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70010000018077": {
+"genres": [
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 8
+},
+"70010000018161": {
+"genres": [
+"動作",
+"射擊"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000018202": {
+"genres": [
+"冒險",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000018203": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000018237": {
+"genres": [
+"交流",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000018262": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000018442": {
+"genres": [
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 4
+},
+"70010000018679": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 2
+},
+"70010000018691": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000018698": {
+"genres": [
+"音樂遊戲"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000018821": {
+"genres": [
+"格鬥"
+],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70010000018834": {
+"genres": [
+"冒險",
+"動作",
+"學習、教育",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000018872": {
+"genres": [
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000018934": {
+"genres": [
+"交流",
+"動作",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000018955": {
+"genres": [
+"冒險",
+"桌上遊戲"
+],
+"local": 1,
+"motion": false,
+"online": 2
+},
+"70010000019036": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000019187": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000019221": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000019241": {
+"genres": [
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70010000019367": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000019372": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000019407": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 8
+},
+"70010000019501": {
+"genres": [
+"動作"
+],
+"local": 4,
+"motion": false,
+"online": 0
+},
+"70010000019627": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000019727": {
+"genres": [
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000019734": {
+"genres": [],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70010000019738": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000019765": {
+"genres": [
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000019769": {
+"genres": [
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000019785": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 2
+},
+"70010000019842": {
+"genres": [
+"益智"
+],
+"local": 1,
+"motion": false,
+"online": 99
+},
+"70010000019844": {
+"genres": [
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000019901": {
+"genres": [
+"動作",
+"益智"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000019943": {
+"genres": [
+"交流",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000019966": {
+"genres": [],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70010000020086": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000020120": {
+"genres": [
+"動作"
+],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70010000020269": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000020273": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000020297": {
+"genres": [
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70010000020629": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70010000020718": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000020843": {
+"genres": [
+"動作"
+],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70010000020986": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000021176": {
+"genres": [
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000021222": {
+"genres": [
+"動作",
+"益智"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000021223": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000021242": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000021252": {
+"genres": [
+"格鬥",
+"派對"
+],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70010000021361": {
+"genres": [
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 1
+},
+"70010000021368": {
+"genres": [
+"交流",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000021394": {
+"genres": [
+"冒險",
+"動作",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000021562": {
+"genres": [
+"射擊"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000021605": {
+"genres": [
+"動作",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70010000021687": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000021825": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000021858": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000022096": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000022316": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000022478": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000022481": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000022591": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000022666": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000022756": {
+"genres": [
+"派對",
+"益智"
+],
+"local": 4,
+"motion": true,
+"online": 4
+},
+"70010000022793": {
+"genres": [
+"動作",
+"射擊"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000022813": {
+"genres": [
+"運動"
+],
+"local": 4,
+"motion": false,
+"online": 0
+},
+"70010000022872": {
+"genres": [
+"冒險",
+"動作",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000022954": {
+"genres": [
+"射擊",
+"角色扮演"
+],
+"local": 2,
+"motion": false,
+"online": 4
+},
+"70010000022968": {
+"genres": [
+"桌上遊戲"
+],
+"local": 4,
+"motion": false,
+"online": 0
+},
+"70010000022993": {
+"genres": [
+"動作"
+],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70010000023127": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000023209": {
+"genres": [],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70010000023460": {
+"genres": [
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000023476": {
+"genres": [
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 10
+},
+"70010000023514": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000023657": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000023734": {
+"genres": [
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000023815": {
+"genres": [
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000023876": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 8
+},
+"70010000023990": {
+"genres": [
+"動作",
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000023998": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000024000": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000024002": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000024288": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000024291": {
+"genres": [
+"冒險",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000024429": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000024516": {
+"genres": [
+"動作"
+],
+"local": 4,
+"motion": false,
+"online": 0
+},
+"70010000024520": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000024522": {
+"genres": [
+"動作",
+"模擬"
+],
+"local": 4,
+"motion": false,
+"online": 8
+},
+"70010000024566": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 8,
+"motion": false,
+"online": 8
+},
+"70010000024934": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000025058": {
+"genres": [],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000025089": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000025169": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000025495": {
+"genres": [
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000026110": {
+"genres": [
+"交流",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70010000026111": {
+"genres": [
+"交流",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70010000026353": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000026355": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000026357": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000026608": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000026878": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000026929": {
+"genres": [
+"冒險",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000027022": {
+"genres": [
+"競賽",
+"運動"
+],
+"local": 1,
+"motion": false,
+"online": 8
+},
+"70010000027085": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000027107": {
+"genres": [
+"冒險",
+"動作",
+"益智"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70010000027332": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000027335": {
+"genres": [
+"冒險",
+"模擬",
+"運動"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000027371": {
+"genres": [
+"冒險",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000027374": {
+"genres": [
+"冒險",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000027450": {
+"genres": [
+"動作",
+"運動"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000027622": {
+"genres": [
+"交流"
+],
+"local": 4,
+"motion": false,
+"online": 8
+},
+"70010000027674": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000027857": {
+"genres": [
+"動作",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 16
+},
+"70010000027950": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000027953": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000027956": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000028031": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000028193": {
+"genres": [
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000028223": {
+"genres": [
+"動作",
+"益智"
+],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70010000028293": {
+"genres": [
+"動作"
+],
+"local": 4,
+"motion": false,
+"online": 2
+},
+"70010000028393": {
+"genres": [
+"訓練"
+],
+"local": 4,
+"motion": true,
+"online": 0
+},
+"70010000028466": {
+"genres": [
+"冒險",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000028539": {
+"genres": [
+"模擬",
+"運動"
+],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70010000028629": {
+"genres": [
+"冒險",
+"動作",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000028630": {
+"genres": [
+"冒險",
+"動作",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000028646": {
+"genres": [
+"工具"
+],
+"local": 1,
+"motion": false,
+"online": 1
+},
+"70010000028777": {
+"genres": [
+"模擬"
+],
+"local": 4,
+"motion": false,
+"online": 0
+},
+"70010000028907": {
+"genres": [
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000028996": {
+"genres": [
+"動作",
+"派對"
+],
+"local": 4,
+"motion": false,
+"online": 0
+},
+"70010000029013": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70010000029098": {
+"genres": [
+"動作",
+"射擊",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 2
+},
+"70010000029214": {
+"genres": [
+"動作",
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000029259": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000029271": {
+"genres": [
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000029277": {
+"genres": [
+"競賽",
+"運動"
+],
+"local": 1,
+"motion": false,
+"online": 8
+},
+"70010000029305": {
+"genres": [
+"動作",
+"益智"
+],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70010000029382": {
+"genres": [
+"射擊",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70010000029522": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000029714": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000029719": {
+"genres": [
+"桌上遊戲",
+"派對",
+"益智",
+"競賽"
+],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70010000029724": {
+"genres": [
+"動作",
+"益智"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000029729": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000029910": {
+"genres": [
+"動作"
+],
+"local": 4,
+"motion": false,
+"online": 0
+},
+"70010000029971": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000030390": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000030488": {
+"genres": [
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70010000030515": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70010000030609": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000030631": {
+"genres": [
+"動作"
+],
+"local": 3,
+"motion": false,
+"online": 0
+},
+"70010000030740": {
+"genres": [
+"冒險",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000030778": {
+"genres": [
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000030971": {
+"genres": [
+"冒險",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000031020": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000031077": {
+"genres": [
+"訓練"
+],
+"local": 2,
+"motion": false,
+"online": 1
+},
+"70010000031180": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000031312": {
+"genres": [
+"動作",
+"派對"
+],
+"local": 4,
+"motion": false,
+"online": 0
+},
+"70010000031759": {
+"genres": [
+"射擊",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 2
+},
+"70010000031908": {
+"genres": [
+"桌上遊戲",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000031946": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000032025": {
+"genres": [
+"動作",
+"派對"
+],
+"local": 4,
+"motion": false,
+"online": 0
+},
+"70010000032293": {
+"genres": [
+"角色扮演",
+"音樂遊戲"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000032355": {
+"genres": [
+"動作",
+"音樂遊戲"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70010000032448": {
+"genres": [
+"益智"
+],
+"local": 1,
+"motion": false,
+"online": 1
+},
+"70010000032526": {
+"genres": [
+"冒險",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000032568": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70010000032628": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70010000032645": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000032656": {
+"genres": [
+"工具",
+"訓練"
+],
+"local": 2,
+"motion": true,
+"online": 0
+},
+"70010000032660": {
+"genres": [
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000032682": {
+"genres": [
+"射擊",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000032838": {
+"genres": [
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000033032": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000033202": {
+"genres": [
+"學習、教育"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000033203": {
+"genres": [
+"學習、教育"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000033208": {
+"genres": [
+"學習、教育",
+"益智"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000033209": {
+"genres": [
+"動作",
+"學習、教育"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000033281": {
+"genres": [
+"交流",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 1
+},
+"70010000033355": {
+"genres": [
+"動作",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 6
+},
+"70010000033408": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000033445": {
+"genres": [
+"動作",
+"益智",
+"音樂遊戲"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70010000033509": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000033621": {
+"genres": [
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 8
+},
+"70010000033694": {
+"genres": [
+"動作",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 8
+},
+"70010000033778": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000033794": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000033861": {
+"genres": [
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000033871": {
+"genres": [
+"冒險",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000033962": {
+"genres": [
+"動作",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000033972": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000034017": {
+"genres": [
+"冒險",
+"動作",
+"模擬"
+],
+"local": 2,
+"motion": false,
+"online": 1
+},
+"70010000034091": {
+"genres": [
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000034112": {
+"genres": [
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000034165": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000034281": {
+"genres": [
+"動作",
+"音樂遊戲"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70010000034284": {
+"genres": [
+"冒險",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000034442": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70010000034469": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000034489": {
+"genres": [
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000034599": {
+"genres": [
+"運動"
+],
+"local": 8,
+"motion": false,
+"online": 0
+},
+"70010000034638": {
+"genres": [
+"格鬥"
+],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70010000034687": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000034768": {
+"genres": [
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000034859": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000035026": {
+"genres": [
+"冒險",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000035097": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000035242": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000035340": {
+"genres": [
+"動作",
+"格鬥",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000035464": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000035483": {
+"genres": [
+"派對",
+"音樂遊戲"
+],
+"local": 4,
+"motion": false,
+"online": 2
+},
+"70010000035513": {
+"genres": [
+"角色扮演",
+"運動"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000035554": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000035555": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000035677": {
+"genres": [
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000035960": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000035981": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000036007": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000036147": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70010000036181": {
+"genres": [
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000036559": {
+"genres": [
+"模擬"
+],
+"local": 4,
+"motion": false,
+"online": 0
+},
+"70010000036800": {
+"genres": [
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000036843": {
+"genres": [
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000037058": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000037156": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000037290": {
+"genres": [
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000037358": {
+"genres": [
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000037361": {
+"genres": [
+"動作",
+"派對"
+],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70010000037403": {
+"genres": [
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000037510": {
+"genres": [
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000037694": {
+"genres": [
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000037701": {
+"genres": [
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000037710": {
+"genres": [
+"動作",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70010000037713": {
+"genres": [
+"交流",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000037815": {
+"genres": [
+"動作",
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000037859": {
+"genres": [
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000037868": {
+"genres": [
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000037992": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 1
+},
+"70010000037994": {
+"genres": [
+"冒險",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000038040": {
+"genres": [
+"模擬"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000038233": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000038385": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000038436": {
+"genres": [
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000038451": {
+"genres": [
+"動作",
+"益智"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70010000038520": {
+"genres": [
+"益智"
+],
+"local": 4,
+"motion": false,
+"online": 0
+},
+"70010000038615": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": true,
+"online": 0
+},
+"70010000038620": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000038625": {
+"genres": [
+"動作",
+"派對",
+"運動"
+],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70010000038630": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000038635": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000038640": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000038655": {
+"genres": [
+"冒險",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000038689": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000038932": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 1
+},
+"70010000039057": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000039065": {
+"genres": [
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000039104": {
+"genres": [
+"派對"
+],
+"local": 1,
+"motion": false,
+"online": 15
+},
+"70010000039410": {
+"genres": [
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70010000039412": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000039478": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000039630": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000039678": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000039777": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000039787": {
+"genres": [
+"動作",
+"派對"
+],
+"local": 4,
+"motion": true,
+"online": 0
+},
+"70010000039879": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000039948": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 2
+},
+"70010000039953": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000039958": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000040056": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000040059": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000040320": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000040395": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000040398": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000040405": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000040482": {
+"genres": [
+"冒險",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000040766": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000041040": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000041114": {
+"genres": [
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000041270": {
+"genres": [
+"學習、教育",
+"工具"
+],
+"local": 1,
+"motion": false,
+"online": 1
+},
+"70010000041353": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000041428": {
+"genres": [
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 6
+},
+"70010000041650": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000041915": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000041992": {
+"genres": [
+"動作",
+"模擬",
+"派對",
+"益智"
+],
+"local": 4,
+"motion": false,
+"online": 0
+},
+"70010000042189": {
+"genres": [
+"冒險",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000042395": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000042399": {
+"genres": [
+"冒險",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000042434": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000042437": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000042453": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000042720": {
+"genres": [
+"訓練"
+],
+"local": 1,
+"motion": true,
+"online": 0
+},
+"70010000042723": {
+"genres": [
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000042727": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000042927": {
+"genres": [
+"冒險",
+"動作",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000042932": {
+"genres": [
+"動作",
+"派對"
+],
+"local": 4,
+"motion": false,
+"online": 1
+},
+"70010000042937": {
+"genres": [
+"動作",
+"桌上遊戲",
+"派對"
+],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70010000043098": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 1
+},
+"70010000043258": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000043295": {
+"genres": [
+"動作",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 10
+},
+"70010000043393": {
+"genres": [
+"冒險",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000043493": {
+"genres": [
+"格鬥"
+],
+"local": 4,
+"motion": false,
+"online": 8
+},
+"70010000043639": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000043791": {
+"genres": [],
+"local": 1,
+"motion": false,
+"online": 1
+},
+"70010000043905": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000044139": {
+"genres": [
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000044144": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000044151": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000044336": {
+"genres": [
+"射擊"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000044377": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000044439": {
+"genres": [
+"模擬"
+],
+"local": 4,
+"motion": false,
+"online": 8
+},
+"70010000044569": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000044640": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000044651": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000044685": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000044834": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000044855": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000044889": {
+"genres": [
+"競賽",
+"運動"
+],
+"local": 2,
+"motion": false,
+"online": 12
+},
+"70010000044954": {
+"genres": [
+"學習、教育",
+"訓練"
+],
+"local": 4,
+"motion": false,
+"online": 1
+},
+"70010000045015": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000045097": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000045148": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000045225": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000045377": {
+"genres": [
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000045422": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000045572": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000045822": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000045827": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000045924": {
+"genres": [
+"冒險",
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000046018": {
+"genres": [
+"冒險",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000046056": {
+"genres": [
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70010000046064": {
+"genres": [
+"動作",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70010000046170": {
+"genres": [
+"格鬥"
+],
+"local": 8,
+"motion": false,
+"online": 8
+},
+"70010000046248": {
+"genres": [
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000046370": {
+"genres": [
+"交流",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000046398": {
+"genres": [
+"動作",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 8
+},
+"70010000046403": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 1
+},
+"70010000046408": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 1
+},
+"70010000046415": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000046418": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000046607": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000046661": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000046680": {
+"genres": [
+"動作",
+"射擊"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000046717": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000046865": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000046982": {
+"genres": [],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70010000047085": {
+"genres": [
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70010000047186": {
+"genres": [
+"冒險",
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 8
+},
+"70010000047203": {
+"genres": [
+"冒險",
+"動作",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000047264": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 4,
+"motion": false,
+"online": 0
+},
+"70010000047453": {
+"genres": [
+"動作",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000047507": {
+"genres": [
+"益智",
+"運動"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000047531": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000047564": {
+"genres": [
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 9
+},
+"70010000047770": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000047936": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000048003": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000048048": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000048069": {
+"genres": [
+"動作",
+"射擊",
+"運動"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000048175": {
+"genres": [
+"冒險",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000048260": {
+"genres": [
+"動作"
+],
+"local": 4,
+"motion": true,
+"online": 0
+},
+"70010000048288": {
+"genres": [
+"桌上遊戲",
+"派對"
+],
+"local": 4,
+"motion": false,
+"online": 0
+},
+"70010000048561": {
+"genres": [
+"冒險",
+"動作",
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70010000048606": {
+"genres": [
+"動作",
+"射擊",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000048818": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000048898": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000048976": {
+"genres": [
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000049039": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000049147": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 8
+},
+"70010000049288": {
+"genres": [
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000049559": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000049707": {
+"genres": [
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000049891": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000049934": {
+"genres": [
+"動作",
+"派對",
+"運動"
+],
+"local": 4,
+"motion": true,
+"online": 2
+},
+"70010000049939": {
+"genres": [
+"動作",
+"運動"
+],
+"local": 8,
+"motion": false,
+"online": 8
+},
+"70010000049977": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000049989": {
+"genres": [
+"交流",
+"模擬"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000050234": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 3
+},
+"70010000050261": {
+"genres": [
+"動作",
+"射擊"
+],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70010000050352": {
+"genres": [
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000050602": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000050752": {
+"genres": [
+"動作",
+"模擬"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000050769": {
+"genres": [
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000050868": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000050875": {
+"genres": [
+"動作"
+],
+"local": 4,
+"motion": false,
+"online": 8
+},
+"70010000050944": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000050975": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 4,
+"motion": false,
+"online": 0
+},
+"70010000050977": {
+"genres": [
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70010000050979": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000050983": {
+"genres": [
+"動作"
+],
+"local": 4,
+"motion": false,
+"online": 0
+},
+"70010000051205": {
+"genres": [
+"冒險",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000051457": {
+"genres": [
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000051655": {
+"genres": [
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 9
+},
+"70010000051665": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 6
+},
+"70010000051700": {
+"genres": [
+"動作",
+"派對"
+],
+"local": 8,
+"motion": false,
+"online": 64
+},
+"70010000051887": {
+"genres": [
+"動作",
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 6
+},
+"70010000051905": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000051982": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70010000052000": {
+"genres": [
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000052060": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000052191": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000052213": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000052337": {
+"genres": [
+"派對",
+"音樂遊戲"
+],
+"local": 6,
+"motion": true,
+"online": 6
+},
+"70010000052513": {
+"genres": [
+"動作",
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000052932": {
+"genres": [
+"動作"
+],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70010000052955": {
+"genres": [
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000053164": {
+"genres": [
+"動作",
+"格鬥"
+],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70010000053193": {
+"genres": [
+"競賽"
+],
+"local": 4,
+"motion": false,
+"online": 12
+},
+"70010000053238": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000053271": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000053339": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000053352": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000053438": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000053608": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000053639": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000053748": {
+"genres": [
+"音樂遊戲"
+],
+"local": 2,
+"motion": true,
+"online": 8
+},
+"70010000053888": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000053969": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70010000053974": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70010000054005": {
+"genres": [
+"冒險",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000054033": {
+"genres": [
+"模擬"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000054078": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000054134": {
+"genres": [
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000054239": {
+"genres": [
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70010000054581": {
+"genres": [
+"派對",
+"運動"
+],
+"local": 4,
+"motion": true,
+"online": 4
+},
+"70010000055108": {
+"genres": [
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70010000055131": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 20
+},
+"70010000055209": {
+"genres": [
+"音樂遊戲"
+],
+"local": 2,
+"motion": false,
+"online": 4
+},
+"70010000055237": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000055251": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000055412": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000055639": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000055740": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000055864": {
+"genres": [
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000055891": {
+"genres": [
+"學習、教育"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000055936": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000056046": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000056623": {
+"genres": [
+"動作",
+"競賽"
+],
+"local": 2,
+"motion": false,
+"online": 4
+},
+"70010000056630": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000056634": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000056757": {
+"genres": [
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 8
+},
+"70010000056879": {
+"genres": [
+"冒險",
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 8
+},
+"70010000056883": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000057065": {
+"genres": [
+"冒險",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000057295": {
+"genres": [
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 8
+},
+"70010000057312": {
+"genres": [
+"桌上遊戲",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000057382": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000057430": {
+"genres": [
+"動作",
+"派對"
+],
+"local": 4,
+"motion": false,
+"online": 16
+},
+"70010000057441": {
+"genres": [
+"交流",
+"冒險",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000057458": {
+"genres": [
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000057557": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000057568": {
+"genres": [
+"派對",
+"音樂遊戲"
+],
+"local": 4,
+"motion": false,
+"online": 2
+},
+"70010000057652": {
+"genres": [
+"動作",
+"射擊"
+],
+"local": 4,
+"motion": false,
+"online": 1
+},
+"70010000057845": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 3,
+"motion": false,
+"online": 0
+},
+"70010000057886": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000057900": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000057916": {
+"genres": [
+"訓練"
+],
+"local": 1,
+"motion": true,
+"online": 0
+},
+"70010000057919": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000057983": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000058126": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000058169": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000058258": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000058417": {
+"genres": [
+"射擊"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000058466": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 4,
+"motion": false,
+"online": 0
+},
+"70010000058659": {
+"genres": [
+"冒險",
+"動作",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000058664": {
+"genres": [
+"動作",
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000058800": {
+"genres": [
+"動作"
+],
+"local": 4,
+"motion": false,
+"online": 0
+},
+"70010000058805": {
+"genres": [
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000058857": {
+"genres": [
+"訓練"
+],
+"local": 2,
+"motion": true,
+"online": 0
+},
+"70010000058972": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000059044": {
+"genres": [
+"交流",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000059130": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000059273": {
+"genres": [
+"動作"
+],
+"local": 4,
+"motion": false,
+"online": 0
+},
+"70010000059380": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000059728": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000059755": {
+"genres": [
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000059821": {
+"genres": [
+"冒險",
+"模擬",
+"音樂遊戲"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000059932": {
+"genres": [
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000059972": {
+"genres": [
+"交流",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000059977": {
+"genres": [
+"冒險",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000059996": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000060022": {
+"genres": [
+"射擊"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000060156": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000060375": {
+"genres": [
+"動作",
+"桌上遊戲",
+"模擬",
+"益智",
+"角色扮演",
+"運動"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000060442": {
+"genres": [
+"冒險",
+"桌上遊戲"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000060447": {
+"genres": [
+"冒險",
+"桌上遊戲"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000060453": {
+"genres": [
+"冒險",
+"桌上遊戲"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000060454": {
+"genres": [
+"冒險",
+"桌上遊戲"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000060521": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000060576": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000061028": {
+"genres": [
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000061075": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000061221": {
+"genres": [
+"訓練"
+],
+"local": 1,
+"motion": true,
+"online": 4
+},
+"70010000061319": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000061416": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000061570": {
+"genres": [
+"射擊"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000061606": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000061609": {
+"genres": [
+"桌上遊戲",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000061623": {
+"genres": [
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000061635": {
+"genres": [
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000061680": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000061714": {
+"genres": [
+"射擊",
+"派對"
+],
+"local": 3,
+"motion": false,
+"online": 0
+},
+"70010000061851": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000061988": {
+"genres": [
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000062055": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000062066": {
+"genres": [
+"桌上遊戲",
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000062082": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000062200": {
+"genres": [
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000062211": {
+"genres": [
+"動作"
+],
+"local": 2,
+"motion": true,
+"online": 2
+},
+"70010000062280": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000062313": {
+"genres": [
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 9
+},
+"70010000062357": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000062424": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000062477": {
+"genres": [],
+"local": 1,
+"motion": false,
+"online": 2
+},
+"70010000062482": {
+"genres": [],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70010000062487": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000062490": {
+"genres": [],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000062494": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000062495": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000062499": {
+"genres": [],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000062503": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000062526": {
+"genres": [],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70010000062587": {
+"genres": [
+"動作"
+],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70010000062699": {
+"genres": [
+"交流",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000062723": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 2
+},
+"70010000062949": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000063213": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000063387": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000063410": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000063712": {
+"genres": [
+"冒險",
+"動作",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000063717": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000063719": {
+"genres": [
+"冒險",
+"動作",
+"模擬"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000063916": {
+"genres": [
+"動作",
+"益智"
+],
+"local": 4,
+"motion": false,
+"online": 1
+},
+"70010000063984": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000063985": {
+"genres": [
+"動作",
+"射擊"
+],
+"local": 4,
+"motion": false,
+"online": 0
+},
+"70010000064268": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000064399": {
+"genres": [
+"競賽",
+"運動"
+],
+"local": 2,
+"motion": false,
+"online": 12
+},
+"70010000064456": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000064543": {
+"genres": [
+"冒險"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000064616": {
+"genres": [
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000064712": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000064760": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000065198": {
+"genres": [],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000065203": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000065579": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000065643": {
+"genres": [
+"動作",
+"射擊"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70010000065727": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000066012": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 8
+},
+"70010000066166": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000066338": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 2
+},
+"70010000066485": {
+"genres": [
+"動作",
+"運動"
+],
+"local": 1,
+"motion": false,
+"online": 12
+},
+"70010000066498": {
+"genres": [
+"動作",
+"射擊",
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000066523": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000066579": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000067133": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000067380": {
+"genres": [
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000067524": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70010000067652": {
+"genres": [
+"桌上遊戲",
+"派對"
+],
+"local": 4,
+"motion": true,
+"online": 4
+},
+"70010000067775": {
+"genres": [
+"冒險",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000067836": {
+"genres": [
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000067841": {
+"genres": [
+"交流",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000068162": {
+"genres": [
+"動作",
+"派對"
+],
+"local": 8,
+"motion": true,
+"online": 0
+},
+"70010000068164": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000068539": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 4,
+"motion": false,
+"online": 0
+},
+"70010000068672": {
+"genres": [
+"冒險",
+"動作",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000068676": {
+"genres": [
+"冒險",
+"動作",
+"模擬"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000068681": {
+"genres": [
+"動作",
+"派對"
+],
+"local": 4,
+"motion": true,
+"online": 0
+},
+"70010000068686": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000068691": {
+"genres": [
+"動作"
+],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70010000068696": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000068797": {
+"genres": [
+"音樂遊戲"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000068799": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000068801": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000068835": {
+"genres": [],
+"local": 1,
+"motion": true,
+"online": 0
+},
+"70010000069081": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000069140": {
+"genres": [
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000069418": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000069423": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000069619": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000069628": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000069636": {
+"genres": [
+"桌上遊戲"
+],
+"local": 6,
+"motion": false,
+"online": 6
+},
+"70010000069648": {
+"genres": [
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70010000069708": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000070137": {
+"genres": [
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 9
+},
+"70010000070162": {
+"genres": [
+"動作",
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70010000070271": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70010000070320": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000070538": {
+"genres": [
+"格鬥"
+],
+"local": 4,
+"motion": false,
+"online": 9
+},
+"70010000070598": {
+"genres": [
+"冒險",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70010000070699": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000070724": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000070780": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000070793": {
+"genres": [],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000070797": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000070996": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000071499": {
+"genres": [
+"動作",
+"派對"
+],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70010000071581": {
+"genres": [],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000071850": {
+"genres": [
+"交流",
+"動作",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000072055": {
+"genres": [
+"桌上遊戲"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000072184": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000072189": {
+"genres": [
+"競賽"
+],
+"local": 1,
+"motion": false,
+"online": 99
+},
+"70010000072194": {
+"genres": [
+"動作",
+"益智"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000072199": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000072307": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000072352": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 3
+},
+"70010000072454": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000072521": {
+"genres": [
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000072745": {
+"genres": [],
+"local": 4,
+"motion": true,
+"online": 0
+},
+"70010000072777": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000072951": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 4,
+"motion": false,
+"online": 0
+},
+"70010000073160": {
+"genres": [
+"動作",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000073185": {
+"genres": [
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000073188": {
+"genres": [],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000073243": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000073735": {
+"genres": [
+"動作",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70010000073751": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000074354": {
+"genres": [
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 8
+},
+"70010000074366": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000074447": {
+"genres": [
+"運動"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000074451": {
+"genres": [
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 9
+},
+"70010000074495": {
+"genres": [
+"交流",
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 2
+},
+"70010000074592": {
+"genres": [
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000074889": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000075308": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000075364": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000075454": {
+"genres": [
+"動作",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000075491": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000075536": {
+"genres": [
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000075618": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000075800": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000076232": {
+"genres": [
+"訓練"
+],
+"local": 1,
+"motion": true,
+"online": 0
+},
+"70010000076238": {
+"genres": [
+"桌上遊戲",
+"派對"
+],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70010000076241": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000076319": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000076813": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000076980": {
+"genres": [
+"訓練",
+"運動"
+],
+"local": 2,
+"motion": true,
+"online": 0
+},
+"70010000077049": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000077060": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000077110": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000077198": {
+"genres": [
+"冒險",
+"音樂遊戲"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000077390": {
+"genres": [
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 9
+},
+"70010000077476": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000077519": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000077703": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70010000077708": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 30
+},
+"70010000077713": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000077850": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000077995": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000078033": {
+"genres": [
+"交流",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000078173": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000078253": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000078419": {
+"genres": [
+"冒險",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000078543": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000078612": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000078956": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000079117": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000079170": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000079188": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000079372": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000079947": {
+"genres": [
+"模擬",
+"競賽",
+"運動"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000080136": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000080185": {
+"genres": [
+"模擬"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000080218": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000080328": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000080506": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000080511": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000080601": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000080667": {
+"genres": [
+"動作",
+"派對"
+],
+"local": 8,
+"motion": false,
+"online": 1
+},
+"70010000080701": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000080741": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000080764": {
+"genres": [
+"動作",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000080878": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000081066": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000081132": {
+"genres": [
+"動作",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000081135": {
+"genres": [
+"冒險",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000081175": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000081191": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 4,
+"motion": false,
+"online": 0
+},
+"70010000081502": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000081908": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000082274": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000082593": {
+"genres": [
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000082611": {
+"genres": [
+"動作",
+"射擊",
+"角色扮演",
+"運動"
+],
+"local": 4,
+"motion": false,
+"online": 0
+},
+"70010000082888": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000083310": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000083392": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70010000083708": {
+"genres": [
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70010000083757": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000083781": {
+"genres": [
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000084030": {
+"genres": [
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 9
+},
+"70010000084139": {
+"genres": [
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000084203": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000084286": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000084299": {
+"genres": [
+"射擊"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000084379": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000084495": {
+"genres": [
+"動作"
+],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70010000084507": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000084535": {
+"genres": [
+"桌上遊戲"
+],
+"local": 1,
+"motion": false,
+"online": 2
+},
+"70010000084541": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000084606": {
+"genres": [
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000084611": {
+"genres": [
+"動作",
+"桌上遊戲",
+"派對"
+],
+"local": 4,
+"motion": true,
+"online": 20
+},
+"70010000084616": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000084621": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000084626": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000084819": {
+"genres": [
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000085473": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000085593": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000085620": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000085759": {
+"genres": [
+"動作",
+"運動"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000085829": {
+"genres": [
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000085995": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000086559": {
+"genres": [
+"動作",
+"射擊"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000086620": {
+"genres": [
+"動作",
+"射擊"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000086636": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000086818": {
+"genres": [
+"音樂遊戲"
+],
+"local": 4,
+"motion": true,
+"online": 0
+},
+"70010000086824": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000086955": {
+"genres": [
+"冒險",
+"動作",
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70010000087219": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000087259": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000087386": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000087427": {
+"genres": [
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70010000087617": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000087875": {
+"genres": [
+"運動"
+],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70010000088118": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000088189": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000088275": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000088368": {
+"genres": [],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000088371": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000088393": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000088835": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 32
+},
+"70010000088857": {
+"genres": [
+"模擬",
+"競賽",
+"運動"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000088981": {
+"genres": [
+"桌上遊戲",
+"派對"
+],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70010000088989": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000089467": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 8
+},
+"70010000089517": {
+"genres": [
+"訓練",
+"運動"
+],
+"local": 2,
+"motion": true,
+"online": 0
+},
+"70010000089832": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000089972": {
+"genres": [
+"動作",
+"派對",
+"益智",
+"運動"
+],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70010000090658": {
+"genres": [
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000090855": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000091019": {
+"genres": [
+"冒險",
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000091057": {
+"genres": [
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70010000091178": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000091313": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70010000091321": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000091351": {
+"genres": [
+"模擬",
+"運動"
+],
+"local": 4,
+"motion": false,
+"online": 22
+},
+"70010000091588": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70010000092322": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000092400": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000092412": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70010000092463": {
+"genres": [
+"格鬥"
+],
+"local": 6,
+"motion": false,
+"online": 8
+},
+"70010000092805": {
+"genres": [
+"交流",
+"冒險",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000092865": {
+"genres": [
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000092998": {
+"genres": [
+"冒險",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000093003": {
+"genres": [
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70010000093174": {
+"genres": [
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000093557": {
+"genres": [
+"交流",
+"冒險",
+"動作",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000093981": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000094197": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000094237": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000094279": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000094292": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000094395": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000094614": {
+"genres": [
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 2
+},
+"70010000094694": {
+"genres": [
+"射擊"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000094814": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000094817": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000094820": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000095021": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000095206": {
+"genres": [
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 16
+},
+"70010000095218": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70010000095224": {
+"genres": [
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000095240": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000095291": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000095333": {
+"genres": [
+"動作",
+"益智"
+],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70010000095400": {
+"genres": [
+"動作",
+"模擬",
+"運動"
+],
+"local": 4,
+"motion": false,
+"online": 10
+},
+"70010000095420": {
+"genres": [
+"冒險",
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000095444": {
+"genres": [
+"動作",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000095550": {
+"genres": [
+"動作",
+"射擊",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000095553": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000095556": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000095559": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000095685": {
+"genres": [
+"冒險",
+"動作",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000095776": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000095788": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000095837": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000095998": {
+"genres": [
+"冒險"
+],
+"local": 2,
+"motion": false,
+"online": 4
+},
+"70010000096069": {
+"genres": [
+"桌上遊戲"
+],
+"local": 6,
+"motion": false,
+"online": 6
+},
+"70010000096136": {
+"genres": [],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000096137": {
+"genres": [
+"冒險",
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000096184": {
+"genres": [
+"模擬"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000096318": {
+"genres": [
+"動作",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 3
+},
+"70010000096458": {
+"genres": [
+"動作"
+],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70010000096476": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000096628": {
+"genres": [],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70010000096808": {
+"genres": [
+"派對",
+"競賽"
+],
+"local": 4,
+"motion": false,
+"online": 24
+},
+"70010000096812": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000096816": {
+"genres": [
+"冒險",
+"學習、教育",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000096820": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000096824": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000096828": {
+"genres": [
+"動作",
+"桌上遊戲",
+"派對"
+],
+"local": 4,
+"motion": true,
+"online": 20
+},
+"70010000096832": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 1
+},
+"70010000096877": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000096950": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000097008": {
+"genres": [
+"動作",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000097120": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000097372": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000097422": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70010000097437": {
+"genres": [
+"冒險",
+"動作",
+"射擊"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70010000097450": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000097555": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 6
+},
+"70010000097760": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000097831": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000098074": {
+"genres": [],
+"local": 1,
+"motion": false,
+"online": 8
+},
+"70010000098128": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000098271": {
+"genres": [
+"動作"
+],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70010000098494": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000098498": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000098501": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000098640": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 2
+},
+"70010000098816": {
+"genres": [
+"動作",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000098977": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70010000098995": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000099069": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000099072": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000099191": {
+"genres": [
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000099272": {
+"genres": [
+"動作",
+"派對"
+],
+"local": 5,
+"motion": false,
+"online": 0
+},
+"70010000099368": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000099562": {
+"genres": [],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000099709": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000099736": {
+"genres": [
+"冒險",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000099817": {
+"genres": [],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000099924": {
+"genres": [
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000099954": {
+"genres": [
+"動作",
+"運動"
+],
+"local": 1,
+"motion": true,
+"online": 12
+},
+"70010000100030": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000100036": {
+"genres": [
+"競賽",
+"運動"
+],
+"local": 1,
+"motion": false,
+"online": 32
+},
+"70010000100129": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000100153": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000100271": {
+"genres": [
+"模擬",
+"運動"
+],
+"local": 4,
+"motion": false,
+"online": 22
+},
+"70010000100319": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000100324": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000100594": {
+"genres": [
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000100831": {
+"genres": [
+"動作",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000100832": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000100863": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000100999": {
+"genres": [
+"桌上遊戲"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70010000101099": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000101230": {
+"genres": [
+"動作",
+"模擬",
+"運動"
+],
+"local": 4,
+"motion": false,
+"online": 10
+},
+"70010000101252": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000101669": {
+"genres": [
+"冒險",
+"動作",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000101678": {
+"genres": [
+"冒險",
+"動作",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000101826": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000101923": {
+"genres": [
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70010000101937": {
+"genres": [
+"動作",
+"模擬"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000102009": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000102055": {
+"genres": [
+"學習、教育",
+"益智"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000102206": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000102605": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70010000102647": {
+"genres": [
+"動作"
+],
+"local": 6,
+"motion": false,
+"online": 8
+},
+"70010000103079": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000103406": {
+"genres": [
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000103580": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000103758": {
+"genres": [
+"動作",
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 8
+},
+"70010000103778": {
+"genres": [
+"動作",
+"派對",
+"競賽"
+],
+"local": 4,
+"motion": false,
+"online": 16
+},
+"70010000103949": {
+"genres": [
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000104021": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000104081": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 2
+},
+"70010000104190": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000104195": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000104294": {
+"genres": [
+"冒險",
+"動作",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000104303": {
+"genres": [
+"冒險",
+"動作",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000104405": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000104450": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000104543": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000104546": {
+"genres": [],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000104852": {
+"genres": [
+"冒險",
+"動作",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000104871": {
+"genres": [
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000104874": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000105178": {
+"genres": [
+"格鬥",
+"運動"
+],
+"local": 4,
+"motion": false,
+"online": 8
+},
+"70010000105266": {
+"genres": [
+"動作",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000105580": {
+"genres": [
+"運動"
+],
+"local": 4,
+"motion": false,
+"online": 20
+},
+"70010000105791": {
+"genres": [
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000105872": {
+"genres": [
+"派對",
+"運動"
+],
+"local": 4,
+"motion": true,
+"online": 4
+},
+"70010000105918": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000105948": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000105975": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000105978": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000105981": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000105987": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000106144": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000106623": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000106691": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000106912": {
+"genres": [
+"交流",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000106931": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70010000106987": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000107266": {
+"genres": [
+"訓練"
+],
+"local": 1,
+"motion": true,
+"online": 0
+},
+"70010000107352": {
+"genres": [
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000107424": {
+"genres": [
+"交流"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70010000107627": {
+"genres": [
+"桌上遊戲"
+],
+"local": 6,
+"motion": false,
+"online": 6
+},
+"70010000107714": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000108241": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000109392": {
+"genres": [
+"動作"
+],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70010000110120": {
+"genres": [
+"運動"
+],
+"local": 4,
+"motion": false,
+"online": 8
+},
+"70010000110126": {
+"genres": [
+"模擬",
+"運動"
+],
+"local": 4,
+"motion": false,
+"online": 100
+},
+"70010000110443": {
+"genres": [
+"交流"
+],
+"local": 4,
+"motion": false,
+"online": 12
+},
+"70010000110457": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000110584": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000110877": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000110908": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70010000111122": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000111170": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70010000111424": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000111537": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000111545": {
+"genres": [
+"動作"
+],
+"local": 4,
+"motion": false,
+"online": 0
+},
+"70010000111549": {
+"genres": [
+"交流",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000111743": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000111761": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000111943": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000111984": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000111987": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000112022": {
+"genres": [],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000112038": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000112062": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000112220": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000112223": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000112372": {
+"genres": [
+"競賽"
+],
+"local": 4,
+"motion": false,
+"online": 12
+},
+"70010000112472": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000112485": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000112596": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000112642": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000112754": {
+"genres": [
+"冒險"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000112759": {
+"genres": [
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000112823": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000113123": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000113126": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000113593": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000113638": {
+"genres": [
+"運動"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70010000113746": {
+"genres": [
+"運動"
+],
+"local": 4,
+"motion": false,
+"online": 2
+},
+"70010000113868": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000113878": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000113894": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000114013": {
+"genres": [
+"動作",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000114444": {
+"genres": [
+"冒險",
+"動作",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000114588": {
+"genres": [],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000114935": {
+"genres": [
+"交流",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000115166": {
+"genres": [
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000115234": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000115570": {
+"genres": [
+"動作"
+],
+"local": 4,
+"motion": false,
+"online": 12
+},
+"70010000115734": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000115738": {
+"genres": [],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000115747": {
+"genres": [
+"冒險",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000115751": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000116109": {
+"genres": [
+"動作",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000116299": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000116303": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000116666": {
+"genres": [
+"交流",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000116672": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 32
+},
+"70010000116690": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70010000116863": {
+"genres": [],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000116891": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000116956": {
+"genres": [
+"動作",
+"模擬",
+"運動"
+],
+"local": 4,
+"motion": false,
+"online": 10
+},
+"70010000117098": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000117105": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000118033": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000118148": {
+"genres": [
+"動作",
+"桌上遊戲",
+"派對"
+],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70010000118153": {
+"genres": [
+"動作",
+"桌上遊戲",
+"派對"
+],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70010000118616": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000118621": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000118955": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000119012": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000119030": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70010000119220": {
+"genres": [
+"動作",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000119287": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000119319": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000119381": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000119403": {
+"genres": [
+"動作",
+"模擬"
+],
+"local": 4,
+"motion": false,
+"online": 8
+},
+"70010000119649": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000119697": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000119700": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000119862": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000120173": {
+"genres": [],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000120384": {
+"genres": [],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70010000120390": {
+"genres": [],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70010000120806": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000121109": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70010000121499": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000121520": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000121624": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000121919": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000122193": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000122379": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000122487": {
+"genres": [
+"冒險",
+"動作",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000122499": {
+"genres": [
+"冒險",
+"動作",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000122674": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000122689": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000122705": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000122821": {
+"genres": [
+"動作",
+"派對"
+],
+"local": 4,
+"motion": false,
+"online": 0
+},
+"70010000122827": {
+"genres": [
+"動作",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70010000122981": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000123170": {
+"genres": [
+"射擊"
+],
+"local": 4,
+"motion": false,
+"online": 8
+},
+"70010000123318": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000123377": {
+"genres": [
+"交流",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000123391": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000123832": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000123836": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000124060": {
+"genres": [
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000124187": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000124587": {
+"genres": [
+"交流",
+"動作",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000124591": {
+"genres": [
+"交流",
+"動作",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000124617": {
+"genres": [
+"模擬",
+"運動"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000124719": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000125088": {
+"genres": [
+"動作"
+],
+"local": 4,
+"motion": false,
+"online": 0
+},
+"70010000125148": {
+"genres": [
+"動作",
+"派對",
+"運動"
+],
+"local": 4,
+"motion": true,
+"online": 2
+},
+"70010000125288": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000125696": {
+"genres": [
+"交流",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70010000125710": {
+"genres": [
+"交流",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000125930": {
+"genres": [
+"冒險",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000126932": {
+"genres": [
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000127776": {
+"genres": [
+"訓練",
+"運動"
+],
+"local": 2,
+"motion": true,
+"online": 0
+},
+"70010000127821": {
+"genres": [
+"桌上遊戲",
+"派對"
+],
+"local": 4,
+"motion": false,
+"online": 0
+},
+"70010000129266": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 5
+},
+"70010000130795": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000131039": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000131077": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000132366": {
+"genres": [
+"益智"
+],
+"local": 4,
+"motion": false,
+"online": 0
+},
+"70010000132540": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000133054": {
+"genres": [
+"動作",
+"射擊"
+],
+"local": 2,
+"motion": false,
+"online": 4
+},
+"70010000133070": {
+"genres": [],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000133231": {
+"genres": [],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70010000133489": {
+"genres": [
+"動作"
+],
+"local": 4,
+"motion": false,
+"online": 0
+},
+"70010000133868": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000133891": {
+"genres": [],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000134063": {
+"genres": [],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000134702": {
+"genres": [],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000135062": {
+"genres": [
+"冒險",
+"動作",
+"模擬"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70010000135068": {
+"genres": [],
+"local": 2,
+"motion": false,
+"online": 1
+},
+"70010000135074": {
+"genres": [],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000136975": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70010000137344": {
+"genres": [],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70010000140347": {
+"genres": [],
+"local": 2,
+"motion": false,
+"online": 4
+},
+"70010000141500": {
+"genres": [],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000004461": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000005301": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000005441": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000006141": {
+"genres": [
+"冒險",
+"桌上遊戲"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000006284": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 8
+},
+"70070000006662": {
+"genres": [
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 1
+},
+"70070000008601": {
+"genres": [
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70070000009301": {
+"genres": [
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 1
+},
+"70070000009402": {
+"genres": [
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 6
+},
+"70070000009403": {
+"genres": [
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 6
+},
+"70070000009702": {
+"genres": [
+"交流",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70070000009704": {
+"genres": [
+"交流",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70070000009982": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 8,
+"motion": false,
+"online": 8
+},
+"70070000010034": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70070000010109": {
+"genres": [
+"競賽",
+"運動"
+],
+"local": 4,
+"motion": false,
+"online": 8
+},
+"70070000010121": {
+"genres": [
+"格鬥"
+],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70070000010705": {
+"genres": [
+"射擊",
+"角色扮演"
+],
+"local": 2,
+"motion": false,
+"online": 4
+},
+"70070000010817": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000010942": {
+"genres": [
+"動作",
+"運動"
+],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70070000011005": {
+"genres": [
+"模擬",
+"運動"
+],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70070000011159": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70070000011210": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70070000011263": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000011265": {
+"genres": [
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 8
+},
+"70070000011421": {
+"genres": [
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 8
+},
+"70070000011781": {
+"genres": [
+"交流",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 1
+},
+"70070000011872": {
+"genres": [
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000012174": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70070000012267": {
+"genres": [
+"動作",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70070000012341": {
+"genres": [
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70070000012393": {
+"genres": [
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70070000012401": {
+"genres": [
+"動作",
+"派對"
+],
+"local": 4,
+"motion": false,
+"online": 0
+},
+"70070000012457": {
+"genres": [
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000012510": {
+"genres": [
+"動作",
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000012582": {
+"genres": [
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70070000012796": {
+"genres": [
+"動作",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000012874": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000012878": {
+"genres": [
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000012880": {
+"genres": [
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000012901": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000012902": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000013017": {
+"genres": [
+"競賽",
+"運動"
+],
+"local": 2,
+"motion": false,
+"online": 12
+},
+"70070000013018": {
+"genres": [
+"競賽",
+"運動"
+],
+"local": 2,
+"motion": false,
+"online": 12
+},
+"70070000013203": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000013410": {
+"genres": [
+"競賽",
+"運動"
+],
+"local": 4,
+"motion": false,
+"online": 8
+},
+"70070000013585": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70070000013631": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000013632": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000013702": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000013807": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70070000013812": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70070000013911": {
+"genres": [
+"桌上遊戲",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 2
+},
+"70070000013994": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70070000014166": {
+"genres": [
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000014218": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 4,
+"motion": false,
+"online": 0
+},
+"70070000014373": {
+"genres": [
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70070000014600": {
+"genres": [
+"冒險",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000014636": {
+"genres": [
+"動作",
+"派對"
+],
+"local": 4,
+"motion": false,
+"online": 0
+},
+"70070000014697": {
+"genres": [
+"冒險",
+"格鬥"
+],
+"local": 6,
+"motion": false,
+"online": 8
+},
+"70070000014833": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 3
+},
+"70070000014835": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 3
+},
+"70070000014860": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000014922": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70070000014930": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000014946": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70070000014991": {
+"genres": [
+"派對",
+"運動"
+],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70070000015002": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000015022": {
+"genres": [
+"競賽",
+"運動"
+],
+"local": 2,
+"motion": false,
+"online": 12
+},
+"70070000015101": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000015110": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 1
+},
+"70070000015153": {
+"genres": [
+"交流",
+"模擬"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70070000015234": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 2
+},
+"70070000015385": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000015456": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70070000015537": {
+"genres": [
+"動作"
+],
+"local": 4,
+"motion": false,
+"online": 0
+},
+"70070000015599": {
+"genres": [
+"動作",
+"射擊"
+],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70070000015609": {
+"genres": [
+"音樂遊戲"
+],
+"local": 2,
+"motion": false,
+"online": 4
+},
+"70070000015615": {
+"genres": [
+"音樂遊戲"
+],
+"local": 2,
+"motion": false,
+"online": 4
+},
+"70070000015833": {
+"genres": [
+"動作",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 8
+},
+"70070000016126": {
+"genres": [
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000016252": {
+"genres": [
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000016359": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 3,
+"motion": false,
+"online": 0
+},
+"70070000016363": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 3,
+"motion": false,
+"online": 0
+},
+"70070000016391": {
+"genres": [
+"派對",
+"競賽"
+],
+"local": 4,
+"motion": false,
+"online": 12
+},
+"70070000016441": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000016737": {
+"genres": [
+"動作",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 8
+},
+"70070000016919": {
+"genres": [
+"動作",
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000016956": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70070000016957": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70070000016959": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000016992": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000016993": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000017251": {
+"genres": [
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000017323": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000017383": {
+"genres": [
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70070000017396": {
+"genres": [
+"音樂遊戲"
+],
+"local": 2,
+"motion": true,
+"online": 8
+},
+"70070000017847": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000017918": {
+"genres": [
+"動作"
+],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70070000017930": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000017954": {
+"genres": [
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70070000017971": {
+"genres": [
+"冒險",
+"動作",
+"模擬"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70070000018341": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000018353": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000018506": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000018612": {
+"genres": [
+"冒險",
+"動作",
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70070000018718": {
+"genres": [
+"冒險",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000018746": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 8
+},
+"70070000018749": {
+"genres": [
+"動作"
+],
+"local": 4,
+"motion": false,
+"online": 8
+},
+"70070000018877": {
+"genres": [
+"競賽",
+"運動"
+],
+"local": 2,
+"motion": false,
+"online": 12
+},
+"70070000018888": {
+"genres": [
+"競賽",
+"運動"
+],
+"local": 2,
+"motion": false,
+"online": 12
+},
+"70070000018995": {
+"genres": [
+"冒險",
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 8
+},
+"70070000018996": {
+"genres": [
+"冒險",
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 8
+},
+"70070000019094": {
+"genres": [
+"動作",
+"運動"
+],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70070000019206": {
+"genres": [
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000019285": {
+"genres": [],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000019362": {
+"genres": [
+"格鬥"
+],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70070000019467": {
+"genres": [
+"動作"
+],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70070000019473": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000019795": {
+"genres": [
+"冒險",
+"動作",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000019798": {
+"genres": [],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70070000019801": {
+"genres": [],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70070000019863": {
+"genres": [
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000019901": {
+"genres": [
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 8
+},
+"70070000020131": {
+"genres": [
+"動作",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000020509": {
+"genres": [
+"動作",
+"派對"
+],
+"local": 4,
+"motion": false,
+"online": 16
+},
+"70070000020541": {
+"genres": [
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000020543": {
+"genres": [
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000020789": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000020795": {
+"genres": [
+"冒險",
+"格鬥"
+],
+"local": 6,
+"motion": false,
+"online": 8
+},
+"70070000020822": {
+"genres": [
+"動作",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70070000020928": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 4,
+"motion": false,
+"online": 0
+},
+"70070000021174": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000021441": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70070000021442": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70070000021542": {
+"genres": [
+"動作",
+"運動"
+],
+"local": 1,
+"motion": false,
+"online": 12
+},
+"70070000021646": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000021720": {
+"genres": [
+"冒險",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000021762": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000021892": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000022372": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 3
+},
+"70070000022373": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 3
+},
+"70070000022631": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000022722": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 20
+},
+"70070000022723": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 20
+},
+"70070000022801": {
+"genres": [
+"冒險"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70070000022804": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000023023": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000023307": {
+"genres": [
+"動作",
+"派對"
+],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70070000023783": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000023910": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000024071": {
+"genres": [
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 6
+},
+"70070000024122": {
+"genres": [
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70070000024492": {
+"genres": [
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000024505": {
+"genres": [
+"冒險",
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000024510": {
+"genres": [
+"動作",
+"射擊",
+"角色扮演"
+],
+"local": 4,
+"motion": false,
+"online": 0
+},
+"70070000024544": {
+"genres": [
+"動作"
+],
+"local": 4,
+"motion": false,
+"online": 6
+},
+"70070000024657": {
+"genres": [
+"動作",
+"射擊"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70070000024774": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000025013": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000025014": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000025079": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000025300": {
+"genres": [
+"冒險",
+"動作",
+"運動"
+],
+"local": 1,
+"motion": false,
+"online": 12
+},
+"70070000025864": {
+"genres": [
+"交流",
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 2
+},
+"70070000026002": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 8
+},
+"70070000026006": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000026357": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000026358": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000026664": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000027056": {
+"genres": [
+"交流",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000027057": {
+"genres": [
+"交流",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000027225": {
+"genres": [
+"格鬥"
+],
+"local": 4,
+"motion": false,
+"online": 9
+},
+"70070000027339": {
+"genres": [
+"冒險",
+"動作",
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70070000027365": {
+"genres": [
+"競賽"
+],
+"local": 4,
+"motion": false,
+"online": 12
+},
+"70070000027422": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000027444": {
+"genres": [
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 9
+},
+"70070000027624": {
+"genres": [
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 16
+},
+"70070000027710": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000027716": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000027746": {
+"genres": [
+"冒險",
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000027752": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000027773": {
+"genres": [
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000027776": {
+"genres": [
+"交流",
+"動作",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000027807": {
+"genres": [
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 8
+},
+"70070000027858": {
+"genres": [
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000027902": {
+"genres": [
+"交流",
+"動作",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000028003": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000028412": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70070000028443": {
+"genres": [
+"動作",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 3
+},
+"70070000028444": {
+"genres": [
+"動作",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 3
+},
+"70070000028546": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000028940": {
+"genres": [
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000028957": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000028958": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000029003": {
+"genres": [
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000029193": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000029195": {
+"genres": [
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000029236": {
+"genres": [
+"動作",
+"格鬥",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000029238": {
+"genres": [
+"動作",
+"格鬥",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000029351": {
+"genres": [
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000029480": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000029486": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000029487": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 2
+},
+"70070000029489": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 2
+},
+"70070000029541": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000029598": {
+"genres": [
+"派對",
+"音樂遊戲"
+],
+"local": 6,
+"motion": true,
+"online": 6
+},
+"70070000029631": {
+"genres": [
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70070000029671": {
+"genres": [
+"動作"
+],
+"local": 6,
+"motion": false,
+"online": 8
+},
+"70070000029675": {
+"genres": [
+"動作"
+],
+"local": 6,
+"motion": false,
+"online": 8
+},
+"70070000029678": {
+"genres": [
+"格鬥"
+],
+"local": 6,
+"motion": false,
+"online": 8
+},
+"70070000029679": {
+"genres": [
+"格鬥"
+],
+"local": 6,
+"motion": false,
+"online": 8
+},
+"70070000029681": {
+"genres": [
+"格鬥"
+],
+"local": 6,
+"motion": false,
+"online": 8
+},
+"70070000029682": {
+"genres": [
+"動作"
+],
+"local": 6,
+"motion": false,
+"online": 8
+},
+"70070000029724": {
+"genres": [
+"學習、教育",
+"益智"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000029749": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000029839": {
+"genres": [
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 6
+},
+"70070000029886": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 4,
+"motion": false,
+"online": 0
+},
+"70070000029961": {
+"genres": [
+"冒險",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000030002": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000030003": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000030573": {
+"genres": [
+"動作",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000030601": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000030642": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70070000030643": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70070000030731": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000030752": {
+"genres": [
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70070000031383": {
+"genres": [
+"動作",
+"模擬",
+"運動"
+],
+"local": 4,
+"motion": false,
+"online": 10
+},
+"70070000031384": {
+"genres": [
+"動作",
+"模擬",
+"運動"
+],
+"local": 4,
+"motion": false,
+"online": 10
+},
+"70070000031430": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000031431": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000031432": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000031621": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 4,
+"motion": false,
+"online": 0
+},
+"70070000031636": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000031637": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000031733": {
+"genres": [
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 4
+},
+"70070000031736": {
+"genres": [
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 4
+},
+"70070000031883": {
+"genres": [
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000031886": {
+"genres": [
+"動作",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000032107": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000032254": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000032265": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000032344": {
+"genres": [
+"冒險",
+"動作",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000033025": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000033166": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000033171": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000033179": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000033182": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000033296": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000033297": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000033300": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000033301": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000033308": {
+"genres": [
+"格鬥",
+"運動"
+],
+"local": 4,
+"motion": false,
+"online": 8
+},
+"70070000033309": {
+"genres": [
+"格鬥",
+"運動"
+],
+"local": 4,
+"motion": false,
+"online": 8
+},
+"70070000033310": {
+"genres": [
+"格鬥",
+"運動"
+],
+"local": 4,
+"motion": false,
+"online": 8
+},
+"70070000033311": {
+"genres": [
+"運動"
+],
+"local": 4,
+"motion": false,
+"online": 20
+},
+"70070000033312": {
+"genres": [
+"運動"
+],
+"local": 4,
+"motion": false,
+"online": 20
+},
+"70070000033622": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70070000033887": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000033926": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000033953": {
+"genres": [
+"冒險",
+"動作",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000034273": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000034596": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70070000034901": {
+"genres": [
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 2
+},
+"70070000034989": {
+"genres": [
+"動作",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70070000035131": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000035431": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000035437": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000035511": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000035523": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70070000035736": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70070000035970": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000035976": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000036016": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000036084": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70070000036174": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000036188": {
+"genres": [
+"運動"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70070000036198": {
+"genres": [
+"運動"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70070000036356": {
+"genres": [
+"動作"
+],
+"local": 4,
+"motion": false,
+"online": 0
+},
+"70070000036361": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000036403": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000036407": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70070000036408": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 4,
+"motion": false,
+"online": 4
+},
+"70070000036422": {
+"genres": [
+"動作",
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 8
+},
+"70070000036426": {
+"genres": [
+"動作",
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 8
+},
+"70070000036472": {
+"genres": [
+"運動"
+],
+"local": 4,
+"motion": false,
+"online": 8
+},
+"70070000036519": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70070000036539": {
+"genres": [
+"模擬",
+"運動"
+],
+"local": 4,
+"motion": false,
+"online": 100
+},
+"70070000036622": {
+"genres": [
+"動作",
+"射擊"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000036735": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70070000037200": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000037201": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000037431": {
+"genres": [
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000037512": {
+"genres": [
+"動作",
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 1
+},
+"70070000037657": {
+"genres": [
+"交流",
+"動作",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000037658": {
+"genres": [
+"交流",
+"動作",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000037859": {
+"genres": [
+"派對",
+"音樂遊戲"
+],
+"local": 6,
+"motion": true,
+"online": 6
+},
+"70070000037860": {
+"genres": [
+"派對",
+"音樂遊戲"
+],
+"local": 6,
+"motion": true,
+"online": 6
+},
+"70070000037861": {
+"genres": [
+"派對",
+"音樂遊戲"
+],
+"local": 6,
+"motion": true,
+"online": 6
+},
+"70070000038056": {
+"genres": [
+"交流"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70070000038441": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000038443": {
+"genres": [
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000038871": {
+"genres": [
+"冒險"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70070000038888": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000039008": {
+"genres": [
+"競賽"
+],
+"local": 4,
+"motion": false,
+"online": 12
+},
+"70070000039009": {
+"genres": [
+"競賽"
+],
+"local": 4,
+"motion": false,
+"online": 12
+},
+"70070000039209": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70070000039321": {
+"genres": [
+"動作"
+],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70070000039557": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70070000039613": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70070000039663": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000039664": {
+"genres": [
+"動作",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000039952": {
+"genres": [
+"動作",
+"射擊"
+],
+"local": 2,
+"motion": false,
+"online": 4
+},
+"70070000040102": {
+"genres": [],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000040147": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000040463": {
+"genres": [
+"冒險",
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000040479": {
+"genres": [
+"競賽"
+],
+"local": 4,
+"motion": false,
+"online": 12
+},
+"70070000040494": {
+"genres": [
+"冒險",
+"動作",
+"格鬥"
+],
+"local": 2,
+"motion": false,
+"online": 2
+},
+"70070000040661": {
+"genres": [
+"競賽",
+"運動"
+],
+"local": 1,
+"motion": false,
+"online": 32
+},
+"70070000040662": {
+"genres": [
+"競賽",
+"運動"
+],
+"local": 1,
+"motion": false,
+"online": 32
+},
+"70070000040663": {
+"genres": [
+"競賽",
+"運動"
+],
+"local": 1,
+"motion": false,
+"online": 32
+},
+"70070000040705": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70070000040707": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 4
+},
+"70070000040883": {
+"genres": [
+"動作",
+"模擬"
+],
+"local": 4,
+"motion": false,
+"online": 8
+},
+"70070000040884": {
+"genres": [
+"動作",
+"模擬"
+],
+"local": 4,
+"motion": false,
+"online": 8
+},
+"70070000040988": {
+"genres": [
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000041090": {
+"genres": [
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000041128": {
+"genres": [
+"動作"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000041362": {
+"genres": [],
+"local": 2,
+"motion": false,
+"online": 4
+},
+"70070000041557": {
+"genres": [
+"交流",
+"冒險",
+"動作",
+"模擬"
+],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000041911": {
+"genres": [],
+"local": 2,
+"motion": false,
+"online": 0
+},
+"70070000041921": {
+"genres": [],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000042016": {
+"genres": [],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000042028": {
+"genres": [],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000042065": {
+"genres": [
+"交流",
+"冒險"
+],
+"local": 1,
+"motion": false,
+"online": 2
+},
+"70070000042071": {
+"genres": [],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000042072": {
+"genres": [],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000042876": {
+"genres": [],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000042877": {
+"genres": [],
+"local": 1,
+"motion": false,
+"online": 0
+},
+"70070000043259": {
+"genres": [],
+"local": 1,
+"motion": false,
+"online": 8
+},
+"70070000043470": {
+"genres": [
+"模擬",
+"角色扮演"
+],
+"local": 1,
+"motion": false,
+"online": 0
+}
+}

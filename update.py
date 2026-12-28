@@ -1,8 +1,9 @@
 """追蹤台灣 eShop 價格（只用 Python 標準函式庫）。
 
 python3 update.py            更新價格 data/games.json（GitHub 每天自動執行）
-python3 update.py --catalog  更新遊戲目錄 data/catalog.json（要在自己的電腦執行，
-                             商店網站對雲端伺服器會要求機器人驗證）
+python3 update.py --catalog  更新遊戲目錄 data/catalog.json，並替新遊戲補上類型、人數等分類
+                             data/details.json（要在自己的電腦執行，商店網站對雲端
+                             伺服器會要求機器人驗證）
 
 名稱、圖片：任天堂香港商店的公開目錄（與台灣區共用遊戲編號）
 台幣價格、折扣期間：任天堂價格 API（country=TW）
@@ -18,8 +19,17 @@ from pathlib import Path
 
 DATA = Path(__file__).parent / "data" / "games.json"
 CATALOG_FILE = DATA.with_name("catalog.json")
+DETAILS_FILE = DATA.with_name("details.json")
 CATALOG = "https://store.nintendo.com.hk/games/all-released-games?product_list_limit=48&p={}"
 PRICE = "https://api.ec.nintendo.com/v1/price?country=TW&lang=zh&ids={}"
+
+
+DETAIL = "https://ec.nintendo.com/HK/zh/{}/{}"
+# 任天堂沒有公開體感標記，只能推測：遊戲說明的用詞，或不支援手提模式（要拆下 Joy-Con 玩）。
+# 單純用陀螺儀瞄準的遊戲不算。
+MOTION = re.compile(r"(?<![立整])體感|搖動遊玩|(?:揮動|揮舞|搖動|傾斜)[^。！\n]{0,8}(?:Joy-?Con|控制器)"
+                    r"|(?:Joy-?Con|控制器)[^。！\n]{0,14}(?:揮動|揮舞|揮拳|搖動|擺動|移動身體|隨著[^。！\n]{0,8}動作)", re.I)
+NO_MOTION = re.compile(r"(?:不支援|不對應|無法使用|沒有)[^。！\n]{0,10}(?:體感|動作感應|陀螺儀)")
 
 
 def get(url, tries=3):
@@ -60,6 +70,48 @@ def fetch_catalog():
     if not total or len(games) < total * 0.9:
         raise RuntimeError(f"目錄只讀到 {len(games)} / {total} 款，網頁格式可能改了")
     return games
+
+
+def parse_details(page):
+    """從遊戲頁面取出類型、同一台主機人數、線上人數、是否可能支援體感。"""
+    ld = re.search(r'<script type="application/ld\+json"[^>]*>(.*?)</script>', page, re.S)
+    raw = page.replace('\\"', '"')
+    players = [json.loads(x) for x in re.findall(r'"playerNumber":(\{[^}]*\})', raw)]
+    if not ld and not players:
+        return None
+    info = json.loads(ld[1]) if ld else {}
+    genres = set(re.findall(r'"subCategory":\{"categoryId":"1","name":"([^"]+)"', raw))
+    genres |= {g for g in (info.get("genre") or "").split(" / ") if g}
+    text = "\n".join([info.get("name") or "", info.get("description") or ""]
+                     + re.findall(r'"(?:catchCopy|accessoryDescription)":"([^"]*)"', raw))
+    modes = set(re.findall(r'"name":"(TV|TABLETOP|HANDHELD)_MODE"', raw))
+    no_handheld = "TABLETOP" in modes and "HANDHELD" not in modes
+    return {
+        "genres": sorted(genres),
+        "local": max((p["offlineMax"] or 0 for p in players), default=0),
+        "online": max((p["onlineMax"] or 0 for p in players), default=0),
+        "motion": no_handheld or bool(MOTION.search(NO_MOTION.sub("", text))),
+    }
+
+
+def fetch_details(ids, details):
+    """只抓還沒有分類的遊戲；個別頁面失敗就跳過，下週再試。"""
+    failed = 0
+    for i in ids:
+        if i in details:
+            continue
+        kind = {"7007": "bundles", "7005": "aocs"}.get(i[:4], "titles")
+        try:
+            d = parse_details(get(DETAIL.format(kind, i), tries=1))
+        except OSError:
+            d = None
+        if d:
+            details[i] = d
+        else:
+            failed += 1
+        time.sleep(0.5)
+    print(f"分類 {len(details)} 款，略過 {failed} 款")
+    return details
 
 
 def fetch_prices(ids):
@@ -123,11 +175,14 @@ def main():
         games = fetch_catalog()
         save(CATALOG_FILE, {"updated": now, "games": games})
         print(f"目錄 {len(games)} 款")
+        details = json.loads(DETAILS_FILE.read_text("utf-8")) if DETAILS_FILE.exists() else {}
+        save(DETAILS_FILE, fetch_details(sorted(games), details))
         return
     old = json.loads(DATA.read_text("utf-8")) if DATA.exists() else {"since": now, "games": {}}
     games = old["games"]
     saved = json.loads(CATALOG_FILE.read_text("utf-8"))
     catalog = saved["games"]
+    details = json.loads(DETAILS_FILE.read_text("utf-8"))
     prices = fetch_prices(sorted(set(catalog) | set(games)))
     live = {k: p for k, p in prices.items() if p["sales_status"] == "onsale" and "regular_price" in p}
     if len(live) < max(50, len(games) * 0.5):
@@ -138,6 +193,7 @@ def main():
     for k, p in live.items():
         g = games.setdefault(k, {})
         g.update(catalog.get(k, {}))
+        g.update(details.get(k, {}))
         apply_price(g, p, now)
     for g in games.values():
         g["verdict"] = verdict(g) if g["on_sale"] else None

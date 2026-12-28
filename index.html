@@ -36,6 +36,8 @@ details{font-size:.875rem}summary{cursor:pointer;color:var(--mute);padding:4px 0
 <div class="bar">
 <input id="q" type="search" placeholder="搜尋遊戲名稱" aria-label="搜尋遊戲名稱">
 <select id="show" aria-label="顯示範圍"><option value="sale">特價中</option><option value="buy">值得買</option><option value="new">最近 3 天開始特價</option><option value="star">我的關注</option><option value="all">全部遊戲</option></select>
+<select id="genre" aria-label="類型"><option value="">所有類型</option></select>
+<select id="players" aria-label="人數"><option value="">不限人數</option><option value="1">單人</option><option value="2">同機 2 人以上</option><option value="3">同機 3 人以上</option><option value="4">同機 4 人以上</option><option value="5">同機 5 人以上</option><option value="online">線上多人</option></select>
 <select id="sort" aria-label="排序"><option value="pct">折扣最多</option><option value="price">價格最低</option><option value="end">最快結束</option><option value="rel">最新發售</option></select>
 </div>
 <p class="mute" id="count" role="status"></p>
@@ -59,6 +61,8 @@ function row(g){
   const v=el('p','v');
   if(g.cur){const [k,t]=g.verdict;v.append(el('b',k,LABEL[k]),'　'+t)}else v.textContent='目前沒有特價';
   mid.append(v);
+  const info=[(g.genres||[]).join('、'),g.local>1?`同機最多 ${g.local} 人`:g.local?'同機 1 人':'',g.online>1?`線上最多 ${g.online} 人`:'',g.motion?'可能支援體感':''].filter(Boolean);
+  if(info.length)mid.append(el('p','mute',info.join('，')));
   const last=g.past.at(-1);
   mid.append(el('p','mute',last?`上次特價 ${nt(last.price)}（-${last.pct}%），${day(last.start)} 起`:'上次特價：尚無紀錄'));
   if(g.past.length>1){const d=el('details'),o=el('ol');d.append(el('summary','',`過去 ${g.past.length} 次特價`));
@@ -73,17 +77,19 @@ function row(g){
   b.onclick=()=>{stars.has(g.id)?stars.delete(g.id):stars.add(g.id);try{localStorage.stars=JSON.stringify([...stars])}catch{}paint()};
   li.append(img,mid,p,b);return li}
 function draw(){
-  const q=$('q').value.trim().toLowerCase(),s=$('show').value,o=$('sort').value,far=Infinity;
-  const r=games.filter(g=>(g.title||'').toLowerCase().includes(q)&&(s=='all'||(s=='star'?stars.has(g.id):g.cur&&(s=='sale'||(s=='buy'?g.verdict[0]=='buy':Date.now()-new Date(g.cur.start)<3*DAY)))));
+  const q=$('q').value.trim().toLowerCase(),s=$('show').value,o=$('sort').value,k=$('genre').value,n=$('players').value,far=Infinity;
+  const r=games.filter(g=>(g.title||'').toLowerCase().includes(q)&&(!k||(k=='motion'?g.motion:g.genres?.includes(k)))&&(!n||(n=='online'?g.online>1:n=='1'?g.local==1:g.local>=n))&&(s=='all'||(s=='star'?stars.has(g.id):g.cur&&(s=='sale'||(s=='buy'?g.verdict[0]=='buy':Date.now()-new Date(g.cur.start)<3*DAY)))));
   const key={pct:g=>-(g.cur?.pct??-1),price:g=>g.cur?.price??g.regular,end:g=>g.cur?+new Date(g.cur.end):far,rel:g=>-(Date.parse(g.released)||0)}[o];
   r.sort((a,b)=>{const x=key(a),y=key(b);return x<y?-1:x>y?1:0});
   $('count').textContent=r.length?`共 ${r.length} 款`:s=='star'?'還沒有關注的遊戲。按遊戲右邊的 ☆ 加入。':'沒有符合的遊戲。';
   $('list').replaceChildren(...r.slice(0,limit).map(row));$('more').hidden=r.length<=limit}
-['q','show','sort'].forEach(i=>$(i).addEventListener('input',()=>{limit=PAGE;draw()}));
+['q','show','genre','players','sort'].forEach(i=>$(i).addEventListener('input',()=>{limit=PAGE;draw()}));
 $('more').onclick=()=>{limit+=PAGE;draw()};
 fetch('data/games.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{
   games=Object.entries(d.games).map(([id,g])=>{const on=g.on_sale&&new Date(g.sales.at(-1).end)>Date.now();return{...g,id,cur:on?g.sales.at(-1):null,past:on?g.sales.slice(0,-1):g.sales}});
+  const c={};games.forEach(g=>g.genres?.forEach(x=>c[x]=(c[x]||0)+1));
+  $('genre').append(...Object.keys(c).sort((a,b)=>c[b]-c[a]).map(x=>new Option(x,x)),new Option('體感（推測）','motion'));
   $('meta').textContent=`台灣區，${new Date(d.updated).toLocaleString('zh-TW',{timeZone:'Asia/Taipei',dateStyle:'medium',timeStyle:'short'})} 更新`;
-  $('foot').textContent=`價格紀錄從 ${day(d.since)} 開始累積。遊戲清單更新於 ${day(d.catalog_updated)}。購買建議只比較價格，不代表遊戲評價。非任天堂官方網站，價格以 eShop 結帳頁為準。`;draw()
+  $('foot').textContent=`價格紀錄從 ${day(d.since)} 開始累積。遊戲清單更新於 ${day(d.catalog_updated)}。購買建議只比較價格，不代表遊戲評價。類型與人數來自任天堂；體感是從遊戲說明推測，可能有遺漏或誤判，購買前請先看遊戲介紹。非任天堂官方網站，價格以 eShop 結帳頁為準。`;draw()
 }).catch(()=>{$('meta').textContent='價格資料讀取失敗，請重新整理。'});
 </script></body></html>
