@@ -5672,13 +5672,24 @@
 "img": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/r/e/re_p_tmp_tw.jpg",
 "local": 4,
 "motion": false,
-"on_sale": false,
+"on_sale": true,
 "online": 2,
 "regular": 1790,
 "released": "2022-09-22",
-"sales": [],
+"sales": [
+{
+"end": "2027-01-24T15:59:59Z",
+"pct": 67,
+"price": 599,
+"regular": 1790,
+"start": "2026-12-29T16:00:00Z"
+}
+],
 "title": "太鼓之達人 咚咚雷音祭 太鼓 Music Pass90天使用券組合包",
-"verdict": null
+"verdict": [
+"buy",
+"折扣很深；還沒有過去紀錄可比"
+]
 },
 "70010000057652": {
 "genres": [
@@ -17871,13 +17882,24 @@
 "img": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/b/4/b428feb08bbc89848ffd738fa601224fb208be31755a73cda4d88f61a8f035da.jpg",
 "local": 2,
 "motion": false,
-"on_sale": false,
+"on_sale": true,
 "online": 0,
 "regular": 1990,
 "released": "2024-06-27",
-"sales": [],
+"sales": [
+{
+"end": "2027-01-24T15:59:59Z",
+"pct": 75,
+"price": 490,
+"regular": 1990,
+"start": "2026-12-29T16:00:00Z"
+}
+],
 "title": "SPY×FAMILY 間諜家家酒 日記大作戰 數位豪華版",
-"verdict": null
+"verdict": [
+"buy",
+"折扣很深；還沒有過去紀錄可比"
+]
 },
 "70070000022804": {
 "genres": [
@@ -21191,5 +21213,5 @@
 }
 },
 "since": "2026-12-28T07:47:22Z",
-"updated": "2026-12-29T00:38:39Z"
+"updated": "2026-12-29T22:14:41Z"
 }
