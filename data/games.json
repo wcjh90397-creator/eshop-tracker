@@ -11781,13 +11781,24 @@
 "img": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/2/6/2638ba8d9b453990cac1279848e4dec3de00f58e37362d0df8d68dee74fce48c.jpg",
 "local": 1,
 "motion": false,
-"on_sale": false,
+"on_sale": true,
 "online": 0,
 "regular": 1880,
 "released": "2025-09-19",
-"sales": [],
+"sales": [
+{
+"end": "2027-01-08T15:59:59Z",
+"pct": 50,
+"price": 940,
+"regular": 1880,
+"start": "2026-12-28T16:00:00Z"
+}
+],
 "title": "空之軌跡 the 1st",
-"verdict": null
+"verdict": [
+"ok",
+"折扣不錯；還沒有過去紀錄可比"
+]
 },
 "70010000098271": {
 "genres": [
@@ -15304,13 +15315,24 @@
 "img": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/a/1/a19b5184df3364b36ec4d209ceced6c633b0519bdef7ea5d33ed2b6a1947db4e.jpg",
 "local": 1,
 "motion": false,
-"on_sale": false,
+"on_sale": true,
 "online": 0,
 "regular": 328,
 "released": "2026-07-23",
-"sales": [],
+"sales": [
+{
+"end": "2027-01-11T15:59:59Z",
+"pct": 30,
+"price": 229,
+"regular": 328,
+"start": "2026-12-28T16:00:00Z"
+}
+],
 "title": "Solateria (火靈之源)",
-"verdict": null
+"verdict": [
+"ok",
+"折扣不錯；還沒有過去紀錄可比"
+]
 },
 "70010000123170": {
 "genres": [
@@ -21169,5 +21191,5 @@
 }
 },
 "since": "2026-12-28T07:47:22Z",
-"updated": "2026-12-28T09:02:55Z"
+"updated": "2026-12-29T00:38:39Z"
 }
