@@ -1132,13 +1132,24 @@
 "img": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/6/a/6a6610eec465161dbe57d1173ae16d0867a5bcecd2d7965555e5b84b442477cd.jpg",
 "local": 4,
 "motion": false,
-"on_sale": false,
+"on_sale": true,
 "online": 0,
 "regular": 1250,
 "released": "2020-03-05",
-"sales": [],
+"sales": [
+{
+"end": "2027-01-14T15:59:59Z",
+"pct": 91,
+"price": 112,
+"regular": 1250,
+"start": "2026-12-30T16:00:00Z"
+}
+],
 "title": "Scribblenauts Showdown",
-"verdict": null
+"verdict": [
+"buy",
+"折扣很深；還沒有過去紀錄可比"
+]
 },
 "70010000029013": {
 "genres": [
@@ -4754,13 +4765,24 @@
 "img": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/l/e/lego_oring_rebrand_nintendo_msh2_1920x1080.jpg",
 "local": 4,
 "motion": false,
-"on_sale": false,
+"on_sale": true,
 "online": 0,
 "regular": 950,
 "released": "2022-04-28",
-"sales": [],
+"sales": [
+{
+"end": "2027-01-14T15:59:59Z",
+"pct": 91,
+"price": 85,
+"regular": 950,
+"start": "2026-12-30T16:00:00Z"
+}
+],
 "title": "LEGO® 漫威超級英雄 2 [LEGO® Marvel Super Heroes 2]",
-"verdict": null
+"verdict": [
+"buy",
+"折扣很深；還沒有過去紀錄可比"
+]
 },
 "70010000050977": {
 "genres": [
@@ -4769,13 +4791,24 @@
 "img": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/n/i/nintendo_lego_worlds_1920x1080.jpg",
 "local": 2,
 "motion": false,
-"on_sale": false,
+"on_sale": true,
 "online": 2,
 "regular": 950,
 "released": "2022-04-28",
-"sales": [],
+"sales": [
+{
+"end": "2027-01-14T15:59:59Z",
+"pct": 87,
+"price": 123,
+"regular": 950,
+"start": "2026-12-30T16:00:00Z"
+}
+],
 "title": "LEGO® Worlds",
-"verdict": null
+"verdict": [
+"buy",
+"折扣很深；還沒有過去紀錄可比"
+]
 },
 "70010000050979": {
 "genres": [
@@ -4785,13 +4818,24 @@
 "img": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/9/4/942420180975f500b610f03f9a2332fbb66033a3de62f89a874403b0faf9baaf_1651107196.jpg",
 "local": 2,
 "motion": false,
-"on_sale": false,
+"on_sale": true,
 "online": 0,
 "regular": 950,
 "released": "2022-04-28",
-"sales": [],
+"sales": [
+{
+"end": "2027-01-14T15:59:59Z",
+"pct": 92,
+"price": 76,
+"regular": 950,
+"start": "2026-12-30T16:00:00Z"
+}
+],
 "title": "《樂高®小城：臥底密探》[LEGO® CITY Undercover]",
-"verdict": null
+"verdict": [
+"buy",
+"折扣很深；還沒有過去紀錄可比"
+]
 },
 "70010000050983": {
 "genres": [
@@ -4800,13 +4844,24 @@
 "img": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/9/6/9610a0645f0a25ff11a6aacc95ec529986387abaa6c8cb1597e3a812675556b8_1651107210.jpg",
 "local": 4,
 "motion": false,
-"on_sale": false,
+"on_sale": true,
 "online": 0,
 "regular": 1250,
 "released": "2022-04-28",
-"sales": [],
+"sales": [
+{
+"end": "2027-01-14T15:59:59Z",
+"pct": 93,
+"price": 87,
+"regular": 1250,
+"start": "2026-12-30T16:00:00Z"
+}
+],
 "title": "LEGO® 旋風忍者®大電影遊戲 [The LEGO® NINJAGO® Movie Videogame]",
-"verdict": null
+"verdict": [
+"buy",
+"折扣很深；還沒有過去紀錄可比"
+]
 },
 "70010000051205": {
 "genres": [
@@ -12732,13 +12787,24 @@
 "img": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/c/a/cabb41ef31e2c9a0a3f50c46f31724c4cde919cc628a20079167325844c26b42.jpg",
 "local": 1,
 "motion": false,
-"on_sale": false,
+"on_sale": true,
 "online": 0,
 "regular": 770,
 "released": "2025-11-20",
-"sales": [],
+"sales": [
+{
+"end": "2027-01-26T15:59:59Z",
+"pct": 50,
+"price": 385,
+"regular": 770,
+"start": "2026-12-30T16:00:00Z"
+}
+],
 "title": "ELDRADOR® CREATURES SHADOWFALL",
-"verdict": null
+"verdict": [
+"ok",
+"折扣不錯；還沒有過去紀錄可比"
+]
 },
 "70010000103580": {
 "genres": [
@@ -16578,13 +16644,24 @@
 "img": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/1/1/1106107417908021b735454ab43cb0d034910b3c60f8b1afa58d42e2980fa39e_1642579912.jpg",
 "local": 2,
 "motion": false,
-"on_sale": false,
+"on_sale": true,
 "online": 0,
 "regular": 2050,
 "released": "2022-04-05",
-"sales": [],
+"sales": [
+{
+"end": "2027-01-14T15:59:59Z",
+"pct": 90,
+"price": 205,
+"regular": 2050,
+"start": "2026-12-30T16:00:00Z"
+}
+],
 "title": "LEGO® Star Wars™: 天行者傳奇豪華版",
-"verdict": null
+"verdict": [
+"buy",
+"折扣很深；還沒有過去紀錄可比"
+]
 },
 "70070000013631": {
 "genres": [
@@ -17593,13 +17670,24 @@
 "img": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/8/d/8d6950111fb9a0ece31708dcd6ac893f93c012bc585a6a09dfd986d56ab483d1_1697227245.jpg",
 "local": 1,
 "motion": false,
-"on_sale": false,
+"on_sale": true,
 "online": 0,
 "regular": 2080,
 "released": "2023-11-14",
-"sales": [],
+"sales": [
+{
+"end": "2027-01-14T15:59:59Z",
+"pct": 90,
+"price": 208,
+"regular": 2080,
+"start": "2026-12-30T16:00:00Z"
+}
+],
 "title": "霍格華茲的傳承：數位豪華版 Hogwarts Legacy: Digital Deluxe Edition",
-"verdict": null
+"verdict": [
+"buy",
+"折扣很深；還沒有過去紀錄可比"
+]
 },
 "70070000019795": {
 "genres": [
@@ -17755,13 +17843,24 @@
 "img": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/e/4/e4b66622cf6492826b7817145f275458c90ed0b7637484a03eebf987f1544155.jpg",
 "local": 1,
 "motion": false,
-"on_sale": false,
+"on_sale": true,
 "online": 12,
 "regular": 1250,
 "released": "2024-11-08",
-"sales": [],
+"sales": [
+{
+"end": "2027-01-14T15:59:59Z",
+"pct": 85,
+"price": 187,
+"regular": 1250,
+"start": "2026-12-30T16:00:00Z"
+}
+],
 "title": "《哈利波特：魁地奇鬥士》豪華版 Harry Potter: Quidditch Champions Deluxe Edition",
-"verdict": null
+"verdict": [
+"buy",
+"折扣很深；還沒有過去紀錄可比"
+]
 },
 "70070000021762": {
 "genres": [
@@ -18128,13 +18227,24 @@
 "img": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/7/b/7b2b7a446f5da1447b8a8a890efc05580b90745adef9ee4b0796af46ad23dfea.jpg",
 "local": 1,
 "motion": false,
-"on_sale": false,
+"on_sale": true,
 "online": 12,
 "regular": 2960,
 "released": "2024-11-08",
-"sales": [],
+"sales": [
+{
+"end": "2027-01-14T15:59:59Z",
+"pct": 90,
+"price": 296,
+"regular": 2960,
+"start": "2026-12-30T16:00:00Z"
+}
+],
 "title": "《霍格華茲的傳承》+《哈利波特：魁地奇鬥士》豪華版組合包 Hogwarts Legacy + Harry Potter: Quidditch Champions Deluxe Editions Bundle",
-"verdict": null
+"verdict": [
+"buy",
+"折扣很深；還沒有過去紀錄可比"
+]
 },
 "70070000025864": {
 "genres": [
@@ -18416,13 +18526,24 @@
 "img": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/1/7/174545ceaee13785f7e73dc9dac60bf7d8e17f510170192a84a9136ae188920d.jpg",
 "local": 1,
 "motion": false,
-"on_sale": false,
+"on_sale": true,
 "online": 0,
 "regular": 2080,
 "released": "2025-06-05",
-"sales": [],
+"sales": [
+{
+"end": "2027-01-14T15:59:59Z",
+"pct": 70,
+"price": 624,
+"regular": 2080,
+"start": "2026-12-30T16:00:00Z"
+}
+],
 "title": "霍格華茲的傳承：數位豪華版 Hogwarts Legacy: Digital Deluxe Edition",
-"verdict": null
+"verdict": [
+"buy",
+"折扣很深；還沒有過去紀錄可比"
+]
 },
 "70070000027752": {
 "genres": [
@@ -20464,13 +20585,24 @@
 "img": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/d/2/d2d6377fc9e45b276336b326bfea0184b01495896f18ba7b8ce75eeaccf00679.jpg",
 "local": 2,
 "motion": false,
-"on_sale": false,
+"on_sale": true,
 "online": 0,
 "regular": 2750,
 "released": "2026-09-18",
-"sales": [],
+"sales": [
+{
+"end": "2027-01-14T15:59:59Z",
+"pct": 40,
+"price": 1650,
+"regular": 2750,
+"start": "2026-12-30T16:00:00Z"
+}
+],
 "title": "《LEGO® 蝙蝠俠™：黑暗騎士傳奇》豪華版 / LEGO® Batman™: Legacy of the Dark Knight Deluxe Edition",
-"verdict": null
+"verdict": [
+"ok",
+"折扣不錯；還沒有過去紀錄可比"
+]
 },
 "70070000037051": {
 "img": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/6/3/636a3736ee47c8dd16d9d6fdb05674c89939eca7f3f89fbf646bcd3e48581467.jpg",
@@ -21213,5 +21345,5 @@
 }
 },
 "since": "2026-12-28T07:47:22Z",
-"updated": "2026-12-29T22:14:41Z"
+"updated": "2026-12-30T22:10:20Z"
 }
