@@ -614,7 +614,7 @@
 "img": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/8/a/8a87b6c21c03139337dccc2b7b89c15278c52997e65bdd088e52ba7006d0e3de.jpg",
 "local": 2,
 "motion": false,
-"on_sale": true,
+"on_sale": false,
 "online": 0,
 "regular": 1250,
 "released": "2021-10-06",
@@ -628,10 +628,7 @@
 }
 ],
 "title": "LEGO® Marvel™超級英雄",
-"verdict": [
-"buy",
-"折扣很深；還沒有過去紀錄可比"
-]
+"verdict": null
 },
 "70010000026929": {
 "genres": [
@@ -3322,7 +3319,7 @@
 "img": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/f/f/ffd29c730d97df31da62218fe0a90fde3be0d4c6a3e1c512e89c9739596ce231.jpg",
 "local": 1,
 "motion": false,
-"on_sale": true,
+"on_sale": false,
 "online": 0,
 "regular": 1748,
 "released": "2021-10-28",
@@ -3336,10 +3333,7 @@
 }
 ],
 "title": "劍為君舞 for S",
-"verdict": [
-"wait",
-"折扣偏小；還沒有過去紀錄可比"
-]
+"verdict": null
 },
 "70010000042720": {
 "genres": [
@@ -4453,7 +4447,7 @@
 "img": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/e/5/e52844f237f452c187db5daec14c3300f45d7be100c1dcff88c7188c8b9b48a9_1642580112.jpg",
 "local": 2,
 "motion": false,
-"on_sale": true,
+"on_sale": false,
 "online": 0,
 "regular": 1790,
 "released": "2022-04-05",
@@ -4467,10 +4461,7 @@
 }
 ],
 "title": "LEGO® Star Wars™: 天行者傳奇 (The Skywalker Saga)",
-"verdict": [
-"buy",
-"折扣很深；還沒有過去紀錄可比"
-]
+"verdict": null
 },
 "70010000049288": {
 "genres": [
@@ -5022,7 +5013,7 @@
 "img": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/f/6/f60ee1eb3186ab1230ed8b02e150e349f79707a956020296d89337a73ae57c8e_1656490376.jpg",
 "local": 1,
 "motion": false,
-"on_sale": true,
+"on_sale": false,
 "online": 0,
 "regular": 1628,
 "released": "2022-07-28",
@@ -5036,10 +5027,7 @@
 }
 ],
 "title": "與魔共舞/Dance with Devils",
-"verdict": [
-"wait",
-"折扣偏小；還沒有過去紀錄可比"
-]
+"verdict": null
 },
 "70010000052213": {
 "genres": [
@@ -5430,7 +5418,7 @@
 "img": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/b/6/b62c56f731fee2c868039c129b0f972e509f80c3072e0b7fdac9b7757c098ab3_1657700033.jpg",
 "local": 1,
 "motion": false,
-"on_sale": true,
+"on_sale": false,
 "online": 0,
 "regular": 1628,
 "released": "2022-09-29",
@@ -5444,10 +5432,7 @@
 }
 ],
 "title": "謊月香格里拉",
-"verdict": [
-"wait",
-"折扣偏小；還沒有過去紀錄可比"
-]
+"verdict": null
 },
 "70010000056046": {
 "genres": [
@@ -5561,7 +5546,7 @@
 "img": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/8/a/8adbf65d3dc102eb33af7594826b04653a78d64336a80c3a2770924f4488d2b2_1664957868.jpg",
 "local": 1,
 "motion": false,
-"on_sale": true,
+"on_sale": false,
 "online": 0,
 "regular": 1628,
 "released": "2022-12-22",
@@ -5575,10 +5560,7 @@
 }
 ],
 "title": "薄櫻鬼 真改 風華傳 for Nintendo Switch",
-"verdict": [
-"wait",
-"折扣偏小；還沒有過去紀錄可比"
-]
+"verdict": null
 },
 "70010000057065": {
 "genres": [
@@ -6621,7 +6603,7 @@
 "img": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/0/f/0fdc29d5fe5224e90baa832a8709a1b3d8766110229048fc54ce5d386a2b5835_1697227259.jpg",
 "local": 1,
 "motion": false,
-"on_sale": true,
+"on_sale": false,
 "online": 0,
 "regular": 1790,
 "released": "2023-11-14",
@@ -6635,10 +6617,7 @@
 }
 ],
 "title": "霍格華茲的傳承 Hogwarts Legacy",
-"verdict": [
-"buy",
-"折扣很深；還沒有過去紀錄可比"
-]
+"verdict": null
 },
 "70010000062357": {
 "genres": [
@@ -6862,7 +6841,7 @@
 "img": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/b/2/b290d6d529e6e3fb6e5d2821ceb7ece7f36a860fff5338e6d26b6ca3265c56b5_1682410665.jpg",
 "local": 1,
 "motion": false,
-"on_sale": true,
+"on_sale": false,
 "online": 0,
 "regular": 1628,
 "released": "2023-06-22",
@@ -6876,10 +6855,7 @@
 }
 ],
 "title": "KLAP!! ～愛與懲罰～for Nintendo Switch",
-"verdict": [
-"wait",
-"折扣偏小；還沒有過去紀錄可比"
-]
+"verdict": null
 },
 "70010000063410": {
 "genres": [
@@ -7236,7 +7212,7 @@
 "img": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/6/a/6a131e8854663330e8a1c9d674bcf8eab6f6459a2c540359e8ec5b3cb8739ab4.jpg",
 "local": 1,
 "motion": false,
-"on_sale": true,
+"on_sale": false,
 "online": 12,
 "regular": 950,
 "released": "2024-11-08",
@@ -7250,10 +7226,7 @@
 }
 ],
 "title": "哈利波特：魁地奇鬥士 Harry Potter: Quidditch Champions",
-"verdict": [
-"buy",
-"折扣很深；還沒有過去紀錄可比"
-]
+"verdict": null
 },
 "70010000066498": {
 "genres": [
@@ -7279,7 +7252,7 @@
 "img": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/5/1/51eb69ae0067ee7d9178ed23e4cd93aaa4a4075d599bc82999842adafe1758e0_1695629698.jpg",
 "local": 1,
 "motion": false,
-"on_sale": true,
+"on_sale": false,
 "online": 0,
 "regular": 1628,
 "released": "2023-11-30",
@@ -7293,10 +7266,7 @@
 }
 ],
 "title": "VARIABLE BARRICADE 百密一疏少女心 NS",
-"verdict": [
-"wait",
-"折扣偏小；還沒有過去紀錄可比"
-]
+"verdict": null
 },
 "70010000066579": {
 "genres": [
@@ -7663,7 +7633,7 @@
 "img": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/c/7/c77a4fd0e0aedea64c35f3f220ba3aa628d9077a47ad0d1795a4297decad5709_1693944074.jpg",
 "local": 1,
 "motion": false,
-"on_sale": true,
+"on_sale": false,
 "online": 0,
 "regular": 1088,
 "released": "2023-10-26",
@@ -7677,10 +7647,7 @@
 }
 ],
 "title": "與魔共舞 我的頌歌",
-"verdict": [
-"wait",
-"折扣偏小；還沒有過去紀錄可比"
-]
+"verdict": null
 },
 "70010000069619": {
 "genres": [
@@ -7971,7 +7938,7 @@
 "img": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/7/c/7c07bc0db1d1de2b8717fdf35ea9e81cc3583981105f32640f063a14bad25705_1700727356.jpg",
 "local": 1,
 "motion": false,
-"on_sale": true,
+"on_sale": false,
 "online": 0,
 "regular": 1628,
 "released": "2023-12-28",
@@ -7985,10 +7952,7 @@
 }
 ],
 "title": "十三支演義 偃月三國傳1・2 for Nintendo Switch",
-"verdict": [
-"wait",
-"折扣偏小；還沒有過去紀錄可比"
-]
+"verdict": null
 },
 "70010000071850": {
 "genres": [
@@ -8258,7 +8222,7 @@
 "img": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/7/4/741634d0232f63c291203eca777a88a6a082ee6a520397cd07a62066dc8836cd_1709626433.jpg",
 "local": 1,
 "motion": false,
-"on_sale": true,
+"on_sale": false,
 "online": 0,
 "regular": 1628,
 "released": "2024-04-18",
@@ -8272,10 +8236,7 @@
 }
 ],
 "title": "Wand of Fortune R for Nintendo Switch",
-"verdict": [
-"wait",
-"折扣偏小；還沒有過去紀錄可比"
-]
+"verdict": null
 },
 "70010000074354": {
 "genres": [
@@ -8906,7 +8867,7 @@
 "img": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/b/e/be8c3f5a7b6beeae95be94ae7aea5d3a359dc2833b752db05848997b2fd38689.jpg",
 "local": 1,
 "motion": false,
-"on_sale": true,
+"on_sale": false,
 "online": 0,
 "regular": 1628,
 "released": "2024-08-08",
@@ -8920,10 +8881,7 @@
 }
 ],
 "title": "茉莉花之炯 天命胤異傳",
-"verdict": [
-"wait",
-"折扣偏小；還沒有過去紀錄可比"
-]
+"verdict": null
 },
 "70010000079947": {
 "genres": [
@@ -9001,7 +8959,7 @@
 "img": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/f/f/ffa195380f0a99c06e0e6a029a3be0df2cb172def61bc6c292599990390231e8.jpg",
 "local": 1,
 "motion": false,
-"on_sale": true,
+"on_sale": false,
 "online": 0,
 "regular": 1628,
 "released": "2024-10-24",
@@ -9015,10 +8973,7 @@
 }
 ],
 "title": "薄櫻鬼 SSL 〜sweet school life〜 for Nintendo Switch",
-"verdict": [
-"wait",
-"折扣偏小；還沒有過去紀錄可比"
-]
+"verdict": null
 },
 "70010000080506": {
 "genres": [
@@ -9027,7 +8982,7 @@
 "img": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/e/2/e2c7edf80771f28bd3eaa6512920c36efec41dd9264dab8aa22171582aed05ef.jpg",
 "local": 1,
 "motion": false,
-"on_sale": true,
+"on_sale": false,
 "online": 0,
 "regular": 1628,
 "released": "2024-09-12",
@@ -9041,10 +8996,7 @@
 }
 ],
 "title": "時鐘機關默示錄",
-"verdict": [
-"wait",
-"折扣偏小；還沒有過去紀錄可比"
-]
+"verdict": null
 },
 "70010000080511": {
 "genres": [
@@ -9080,7 +9032,7 @@
 "img": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/c/5/c5977c418e04ded1f40d7e2620329069bd1ca9645528dc7c7980a99b763370d2.jpg",
 "local": 1,
 "motion": false,
-"on_sale": true,
+"on_sale": false,
 "online": 0,
 "regular": 1628,
 "released": "2024-11-28",
@@ -9094,10 +9046,7 @@
 }
 ],
 "title": "Wand of Fortune R2 ～湮沒於時空中的默示錄～ for Nintendo Switch",
-"verdict": [
-"wait",
-"折扣偏小；還沒有過去紀錄可比"
-]
+"verdict": null
 },
 "70010000080667": {
 "genres": [
@@ -10033,7 +9982,7 @@
 "img": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/2/a/2a99dca6b0395b14c03931e58c816340ec4356eff90d76240a0a14ec030ae0f7.jpg",
 "local": 1,
 "motion": false,
-"on_sale": true,
+"on_sale": false,
 "online": 0,
 "regular": 1628,
 "released": "2025-03-20",
@@ -10047,10 +9996,7 @@
 }
 ],
 "title": "米斯托尼亞的翅望 -The Lost Delight-",
-"verdict": [
-"wait",
-"折扣偏小；還沒有過去紀錄可比"
-]
+"verdict": null
 },
 "70010000087259": {
 "genres": [
@@ -10059,7 +10005,7 @@
 "img": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/5/e/5e70697952afc9d059d76dcaf45786e985bc841c59df12680cdb7ddadf004558.jpg",
 "local": 1,
 "motion": false,
-"on_sale": true,
+"on_sale": false,
 "online": 0,
 "regular": 1628,
 "released": "2025-02-27",
@@ -10073,10 +10019,7 @@
 }
 ],
 "title": "薄櫻鬼 真改 月影之抄 銀星之抄",
-"verdict": [
-"wait",
-"折扣偏小；還沒有過去紀錄可比"
-]
+"verdict": null
 },
 "70010000087386": {
 "genres": [
@@ -10437,7 +10380,7 @@
 "img": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/c/4/c496c45e3b3fd2d811b7b94d9162afd3dd846c58538b97d6895404699873da60.jpg",
 "local": 1,
 "motion": false,
-"on_sale": true,
+"on_sale": false,
 "online": 0,
 "regular": 1488,
 "released": "2025-08-28",
@@ -10451,10 +10394,7 @@
 }
 ],
 "title": "如果這個世界有神明大人存在的話",
-"verdict": [
-"wait",
-"折扣偏小；還沒有過去紀錄可比"
-]
+"verdict": null
 },
 "70010000091313": {
 "genres": [
@@ -10479,7 +10419,7 @@
 "img": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/b/9/b901304421ee1116ffd15c22d27549f039eacbd9e44551aa6a0e38b2574106c0.jpg",
 "local": 1,
 "motion": false,
-"on_sale": true,
+"on_sale": false,
 "online": 0,
 "regular": 1488,
 "released": "2025-06-12",
@@ -10493,10 +10433,7 @@
 }
 ],
 "title": "Wand of Fortune R2 FD ～獻給妳的終章～ for Nintendo Switch",
-"verdict": [
-"wait",
-"折扣偏小；還沒有過去紀錄可比"
-]
+"verdict": null
 },
 "70010000091351": {
 "genres": [
@@ -10855,7 +10792,7 @@
 "img": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/2/3/231ae4ecdf966d05cd2bfed318ee7c611b30697e5728ddb4c10ff695ed144911.jpg",
 "local": 1,
 "motion": false,
-"on_sale": true,
+"on_sale": false,
 "online": 0,
 "regular": 1748,
 "released": "2025-08-14",
@@ -10869,10 +10806,7 @@
 }
 ],
 "title": "DIABOLIK LOVERS CHAOS LINEAGE 魔鬼戀人 混亂族譜",
-"verdict": [
-"wait",
-"折扣偏小；還沒有過去紀錄可比"
-]
+"verdict": null
 },
 "70010000094817": {
 "genres": [
@@ -10881,7 +10815,7 @@
 "img": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/e/3/e3b16a19b06a9fb2a632ed23617b23867b9979549555455c9ff47eb19793628b.jpg",
 "local": 1,
 "motion": false,
-"on_sale": true,
+"on_sale": false,
 "online": 0,
 "regular": 1488,
 "released": "2025-10-30",
@@ -10895,10 +10829,7 @@
 }
 ],
 "title": "緋色的碎片 玉依姬奇譚 ～記憶中的顏色～ for Nintendo Switch",
-"verdict": [
-"wait",
-"折扣偏小；還沒有過去紀錄可比"
-]
+"verdict": null
 },
 "70010000094820": {
 "genres": [
@@ -10907,7 +10838,7 @@
 "img": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/9/8/98081265511139715b58d05eab38fefe1e2e90ea6fd70d0d0488c4dcacbd400e.jpg",
 "local": 1,
 "motion": false,
-"on_sale": true,
+"on_sale": false,
 "online": 0,
 "regular": 1488,
 "released": "2025-11-13",
@@ -10921,10 +10852,7 @@
 }
 ],
 "title": "冬園的祭奠",
-"verdict": [
-"wait",
-"折扣偏小；還沒有過去紀錄可比"
-]
+"verdict": null
 },
 "70010000095021": {
 "genres": [
@@ -11114,7 +11042,7 @@
 "img": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/1/4/1474ec0ae203ee7a392f89ad9cf9d630b7f2d13b1300c65d27e435a607c0bda5.jpg",
 "local": 1,
 "motion": false,
-"on_sale": true,
+"on_sale": false,
 "online": 0,
 "regular": 1790,
 "released": "2025-06-05",
@@ -11128,10 +11056,7 @@
 }
 ],
 "title": "霍格華茲的傳承Hogwarts Legacy",
-"verdict": [
-"buy",
-"折扣很深；還沒有過去紀錄可比"
-]
+"verdict": null
 },
 "70010000095444": {
 "genres": [
@@ -12142,7 +12067,7 @@
 "img": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/8/8/889f2cf934145fc3a1e1d125fa9d9a2d7575b7d9aab10857245af08675ce6ee7.jpg",
 "local": 2,
 "motion": false,
-"on_sale": true,
+"on_sale": false,
 "online": 0,
 "regular": 2149,
 "released": "2026-09-18",
@@ -12156,10 +12081,7 @@
 }
 ],
 "title": "LEGO® 蝙蝠俠™：黑暗騎士傳奇 / LEGO® Batman™: Legacy of the Dark Knight",
-"verdict": [
-"ok",
-"折扣不錯；還沒有過去紀錄可比"
-]
+"verdict": null
 },
 "70010000099736": {
 "genres": [
@@ -12449,7 +12371,7 @@
 "img": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/e/5/e536b66f85cf3e5899da663d32c7e60c513a60ed78c817bb01a631e17918414a.jpg",
 "local": 1,
 "motion": false,
-"on_sale": true,
+"on_sale": false,
 "online": 0,
 "regular": 1488,
 "released": "2026-04-23",
@@ -12463,10 +12385,7 @@
 }
 ],
 "title": "DYNAMIC CHORD 動態和弦 feat.[rêve parfait] Remaster edition",
-"verdict": [
-"wait",
-"折扣偏小；還沒有過去紀錄可比"
-]
+"verdict": null
 },
 "70010000100999": {
 "genres": [
@@ -13029,7 +12948,7 @@
 "img": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/8/a/8a7840bb6891ecea004b1bbe42780aaccbe4dff542adb96270cd1e8000cd0e2d.jpg",
 "local": 1,
 "motion": false,
-"on_sale": true,
+"on_sale": false,
 "online": 0,
 "regular": 1488,
 "released": "2026-06-11",
@@ -13043,10 +12962,7 @@
 }
 ],
 "title": "絕對階級學園",
-"verdict": [
-"wait",
-"折扣偏小；還沒有過去紀錄可比"
-]
+"verdict": null
 },
 "70010000104450": {
 "genres": [
@@ -13346,7 +13262,7 @@
 "img": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/b/6/b6572baf2c6dbe7cdb7b4ba7e28021a6bd5cad4dcd897b374cdfe58a024c246e_1.jpg",
 "local": 2,
 "motion": false,
-"on_sale": true,
+"on_sale": false,
 "online": 0,
 "regular": 1290,
 "released": "2026-10-16",
@@ -13360,10 +13276,7 @@
 }
 ],
 "title": "LEGO® Harry Potter™ Collection",
-"verdict": [
-"ok",
-"折扣不錯；還沒有過去紀錄可比"
-]
+"verdict": null
 },
 "70010000106623": {
 "genres": [
@@ -14515,7 +14428,7 @@
 "img": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/0/e/0e70ae7c9d3616d49d0f79a78cb3e03279f4473d68cfdc73b762c37524ed90d4.jpg",
 "local": 1,
 "motion": false,
-"on_sale": true,
+"on_sale": false,
 "online": 0,
 "regular": 1488,
 "released": "2026-09-24",
@@ -14529,10 +14442,7 @@
 }
 ],
 "title": "時鐘機關的Leyline-於蜃景中彷徨的魔女-",
-"verdict": [
-"wait",
-"折扣偏小；還沒有過去紀錄可比"
-]
+"verdict": null
 },
 "70010000116109": {
 "genres": [
@@ -14583,7 +14493,7 @@
 "img": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/d/c/dc52605d592d57713e198fd5785f2f1a5ea7a3b593780e79848a2a029f8db2a9.jpg",
 "local": 1,
 "motion": false,
-"on_sale": true,
+"on_sale": false,
 "online": 0,
 "regular": 1488,
 "released": "2026-07-23",
@@ -14597,10 +14507,7 @@
 }
 ],
 "title": "三國戀戰記～少女的兵法！～",
-"verdict": [
-"wait",
-"折扣偏小；還沒有過去紀錄可比"
-]
+"verdict": null
 },
 "70010000116666": {
 "genres": [
@@ -14960,7 +14867,7 @@
 "img": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/5/a/5ae68c019cc2e3a31499037af206f17a0357f21182f06e6cda060f21f1cd5ba5.jpg",
 "local": 1,
 "motion": false,
-"on_sale": true,
+"on_sale": false,
 "online": 0,
 "regular": 1748,
 "released": "2026-06-25",
@@ -14974,10 +14881,7 @@
 }
 ],
 "title": "DIABOLIK LOVERS LUNATIC FATE 魔鬼戀人 狂亂命運 GRAND EDITION",
-"verdict": [
-"wait",
-"折扣偏小；還沒有過去紀錄可比"
-]
+"verdict": null
 },
 "70010000119319": {
 "genres": [
@@ -15237,7 +15141,7 @@
 "img": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/d/1/d126dd9136320848edcf0999dc5c2a4c454e2afebb2e7043d8f620b445e653fb.jpg",
 "local": 1,
 "motion": false,
-"on_sale": true,
+"on_sale": false,
 "online": 0,
 "regular": 1488,
 "released": "2026-08-20",
@@ -15251,10 +15155,7 @@
 }
 ],
 "title": "大正×對稱愛麗絲 all in one",
-"verdict": [
-"wait",
-"折扣偏小；還沒有過去紀錄可比"
-]
+"verdict": null
 },
 "70010000122193": {
 "genres": [
@@ -17052,7 +16953,7 @@
 "img": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/1/2/12bbea537c1da89105a4b0314a3de883244c5b3fcbcd4b868b580eb04aacc5c9_1667246533.jpg",
 "local": 2,
 "motion": false,
-"on_sale": true,
+"on_sale": false,
 "online": 0,
 "regular": 2380,
 "released": "2022-11-01",
@@ -17066,10 +16967,7 @@
 }
 ],
 "title": "LEGO® Star Wars™: 天行者傳奇銀河版",
-"verdict": [
-"buy",
-"折扣很深；還沒有過去紀錄可比"
-]
+"verdict": null
 },
 "70070000015785": {
 "img": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/9/9/9951b890b9dd7396dbdb9b8d3c6eae2442ef9dd9cfdd080067f14195bd5e38c3_1669104903.jpg",
@@ -18595,7 +18493,7 @@
 "img": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/9/d/9d48f00a92e93559dbb760d5dced8ec0f06fe5a1930850850233ab44622d7983.jpg",
 "local": 2,
 "motion": false,
-"on_sale": true,
+"on_sale": false,
 "online": 8,
 "regular": 1790,
 "released": "2025-05-14",
@@ -18609,10 +18507,7 @@
 }
 ],
 "title": "真人快打™1：終極版 Mortal Kombat™ 1: Definitive Edition",
-"verdict": [
-"buy",
-"折扣很深；還沒有過去紀錄可比"
-]
+"verdict": null
 },
 "70070000027858": {
 "genres": [
@@ -20499,7 +20394,7 @@
 "img": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/5/c/5ca70a5faf834247f3e4813da0c1331fc68eed4a4aea32b9ba55e0003daacab2_1.jpg",
 "local": 4,
 "motion": false,
-"on_sale": true,
+"on_sale": false,
 "online": 8,
 "regular": 2799,
 "released": "2026-09-25",
@@ -20513,10 +20408,7 @@
 }
 ],
 "title": "《EA SPORTS FC™ 27》終極版",
-"verdict": [
-"buy",
-"折扣很深；還沒有過去紀錄可比"
-]
+"verdict": null
 },
 "70070000036519": {
 "genres": [
@@ -20542,7 +20434,7 @@
 "img": "https://store.nintendo.com.hk/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/9/e/9e3c31bf1e047bd9e71fe68316e476b1737d136ec0b92a505f9fb2becdcf51d4_1.jpg",
 "local": 4,
 "motion": false,
-"on_sale": true,
+"on_sale": false,
 "online": 100,
 "regular": 2999,
 "released": "2026-09-25",
@@ -20556,10 +20448,7 @@
 }
 ],
 "title": "《EA SPORTS FC™ 27》終極版",
-"verdict": [
-"buy",
-"折扣很深；還沒有過去紀錄可比"
-]
+"verdict": null
 },
 "70070000036622": {
 "genres": [
@@ -21345,5 +21234,5 @@
 }
 },
 "since": "2026-12-28T07:47:22Z",
-"updated": "2026-12-30T22:10:20Z"
+"updated": "2026-12-31T21:53:04Z"
 }
